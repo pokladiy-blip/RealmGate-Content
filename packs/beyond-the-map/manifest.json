@@ -1,0 +1,818 @@
+{
+  "name": "Beyond the Map",
+  "version": "1.0.0-beta.1",
+  "minecraft": "1.21.1",
+  "loader": "neoforge-21.1.265",
+  "files": [
+    {
+      "projectID": 455508,
+      "fileID": 6661598,
+      "required": false,
+      "isLocked": false
+    },
+    {
+      "projectID": 1307924,
+      "fileID": 9877801,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 429235,
+      "fileID": 7524151,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 463155,
+      "fileID": 9225531,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 263420,
+      "fileID": 9067173,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1355708,
+      "fileID": 9886332,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 326652,
+      "fileID": 8889050,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 916747,
+      "fileID": 9809320,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 890755,
+      "fileID": 7768445,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 485681,
+      "fileID": 6383261,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1543292,
+      "fileID": 8113055,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 388800,
+      "fileID": 6794589,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 417645,
+      "fileID": 7966681,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 423602,
+      "fileID": 8979489,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 317780,
+      "fileID": 9067277,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1015112,
+      "fileID": 5954804,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 626761,
+      "fileID": 8657120,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1702446,
+      "fileID": 9508139,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1152732,
+      "fileID": 8920586,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1015127,
+      "fileID": 6300968,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 790626,
+      "fileID": 9861439,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 962544,
+      "fileID": 9467823,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 250398,
+      "fileID": 9874881,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 693313,
+      "fileID": 9113612,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 457570,
+      "fileID": 7276577,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1073022,
+      "fileID": 8397162,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 448233,
+      "fileID": 9752280,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 248787,
+      "fileID": 7854442,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 324717,
+      "fileID": 8591319,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 955399,
+      "fileID": 8109792,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1583035,
+      "fileID": 8871534,
+      "required": false,
+      "isLocked": false
+    },
+    {
+      "projectID": 495267,
+      "fileID": 7810574,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1120746,
+      "fileID": 9721080,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1369487,
+      "fileID": 7264569,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 525480,
+      "fileID": 6593297,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 308989,
+      "fileID": 5694215,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 715660,
+      "fileID": 8922038,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 257814,
+      "fileID": 9949478,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 686911,
+      "fileID": 9165518,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 679177,
+      "fileID": 7810552,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 738663,
+      "fileID": 9565202,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 911456,
+      "fileID": 6774230,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 522351,
+      "fileID": 6118136,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1236964,
+      "fileID": 8555764,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1100379,
+      "fileID": 6879980,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1015146,
+      "fileID": 5812546,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 283644,
+      "fileID": 9153039,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 442354,
+      "fileID": 6598103,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 495476,
+      "fileID": 9331322,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 412082,
+      "fileID": 9724360,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 419699,
+      "fileID": 9608861,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 412525,
+      "fileID": 7446147,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1123977,
+      "fileID": 9938083,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1015123,
+      "fileID": 5924482,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 714059,
+      "fileID": 6467772,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 410295,
+      "fileID": 5453385,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1070751,
+      "fileID": 9839882,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 240630,
+      "fileID": 9452611,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1264423,
+      "fileID": 8887463,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1281310,
+      "fileID": 9298019,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1015115,
+      "fileID": 5924487,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 444699,
+      "fileID": 6779573,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1015114,
+      "fileID": 6276955,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1627253,
+      "fileID": 8518866,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 421897,
+      "fileID": 9707371,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 348521,
+      "fileID": 5729127,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 659897,
+      "fileID": 8047971,
+      "required": false,
+      "isLocked": false
+    },
+    {
+      "projectID": 1015100,
+      "fileID": 8894736,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 501159,
+      "fileID": 5865195,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 551736,
+      "fileID": 6044477,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 838411,
+      "fileID": 8268988,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 806044,
+      "fileID": 7087488,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1168509,
+      "fileID": 7342615,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 340583,
+      "fileID": 8806071,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 638111,
+      "fileID": 6372979,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 580689,
+      "fileID": 9600289,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1015118,
+      "fileID": 6606621,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 520110,
+      "fileID": 6423863,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 627986,
+      "fileID": 9280587,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 840254,
+      "fileID": 8597620,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 243121,
+      "fileID": 8895753,
+      "required": false,
+      "isLocked": false
+    },
+    {
+      "projectID": 398521,
+      "fileID": 8765184,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1138130,
+      "fileID": 9541624,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 351264,
+      "fileID": 9641139,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 575424,
+      "fileID": 6110662,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 499980,
+      "fileID": 9933423,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1689768,
+      "fileID": 9527937,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 858542,
+      "fileID": 5831692,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 422301,
+      "fileID": 9758733,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1015144,
+      "fileID": 5812532,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1527587,
+      "fileID": 8209287,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1244616,
+      "fileID": 7796582,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 388172,
+      "fileID": 9939003,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 271740,
+      "fileID": 6751464,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 444941,
+      "fileID": 7216851,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1015096,
+      "fileID": 5812193,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 856996,
+      "fileID": 8241767,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 968868,
+      "fileID": 7980010,
+      "required": false,
+      "isLocked": false
+    },
+    {
+      "projectID": 394468,
+      "fileID": 8756580,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 940057,
+      "fileID": 6054947,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1544342,
+      "fileID": 9367649,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 291874,
+      "fileID": 6182596,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 261251,
+      "fileID": 8135209,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1577618,
+      "fileID": 8290178,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 938643,
+      "fileID": 5453382,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 658587,
+      "fileID": 7389814,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 312353,
+      "fileID": 8791899,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1606434,
+      "fileID": 9623121,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1291754,
+      "fileID": 9154293,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 899386,
+      "fileID": 9037421,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 316582,
+      "fileID": 9289316,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 532286,
+      "fileID": 9587512,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1456415,
+      "fileID": 8466294,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 428151,
+      "fileID": 9484487,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1111586,
+      "fileID": 6913179,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1219053,
+      "fileID": 9595392,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 445274,
+      "fileID": 7586568,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1088877,
+      "fileID": 8130121,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 639842,
+      "fileID": 8430183,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 238222,
+      "fileID": 9205121,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1543537,
+      "fileID": 8107791,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1421597,
+      "fileID": 9084497,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1015157,
+      "fileID": 6485740,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 447673,
+      "fileID": 9324102,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 891324,
+      "fileID": 6492670,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 254284,
+      "fileID": 9254776,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1015105,
+      "fileID": 6272264,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 676136,
+      "fileID": 5591286,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1390302,
+      "fileID": 7252696,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 421377,
+      "fileID": 6254465,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 309927,
+      "fileID": 9806453,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 532127,
+      "fileID": 6400660,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 367706,
+      "fileID": 9764735,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 618298,
+      "fileID": 9893448,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 60089,
+      "fileID": 5637846,
+      "required": true,
+      "isLocked": false
+    }
+  ]
+}

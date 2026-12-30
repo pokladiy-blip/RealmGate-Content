@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "packs": [
+    {
+      "name": "Whispers of the Arcane",
+      "lines": [
+        "Whispers of",
+        "the Arcane"
+      ],
+      "genre": "Магия и приключения",
+      "description": "Изучи тайны тауматургии и реши судьбу мира, в котором Завеса становится всё тоньше.",
+      "version": "0.9.6-rc.7",
+      "color": "#d7adff",
+      "image": "art/whispers.png",
+      "id": "whispers-of-the-arcane",
+      "minecraft": "1.21.1",
+      "status": "planned",
+      "imageSha256": "d203c55822b89a356e7eae8c28c53d7f911a8cc7fd1d3469d676c22dc49d485d"
+    },
+    {
+      "name": "Hearth & Hatchlings",
+      "lines": [
+        "Hearth &",
+        "Hatchlings"
+      ],
+      "genre": "Драконы и путешествия",
+      "description": "Обоснуйся в горной долине, вырасти своего первого дракона и узнай, что скрывается за снежными вершинами.",
+      "version": "Концепт",
+      "color": "#ffcd78",
+      "image": "art/hearth.png",
+      "id": "hearth-and-hatchlings",
+      "minecraft": "1.21.1",
+      "status": "planned",
+      "imageSha256": "bfd4f1eeddc145d3769f2bd39cffd24b54952a5a479747714a8b1686b87daa40"
+    },
+    {
+      "name": "Veilborn: Arcane Legacy",
+      "lines": [
+        "Veilborn",
+        "Arcane Legacy"
+      ],
+      "genre": "Тёмное фэнтези и RPG",
+      "description": "Найди источник скверны в парящей крепости. Каждое запретное заклинание приближает мир к гибели.",
+      "version": "Концепт",
+      "color": "#72f6ca",
+      "image": "art/veilborn.png",
+      "id": "veilborn",
+      "minecraft": "1.21.1",
+      "status": "planned",
+      "imageSha256": "70e250306075f775439800e8aaf3fcece9a9d32f6f7225b0849b016444888b63"
+    },
+    {
+      "name": "Beyond the Map",
+      "lines": [
+        "Beyond",
+        "the Map"
+      ],
+      "genre": "Vanilla+ · Экспедиции",
+      "description": "За перевалом карта обрывается. Возьми факел, пройди через заброшенный мост и выясни, кто зажигает огни в старой крепости.",
+      "version": "1.0.0-beta.1",
+      "color": "#ffbe72",
+      "image": "art/beyond.png",
+      "kind": "beyond",
+      "id": "beyond-the-map",
+      "minecraft": "1.21.1",
+      "status": "local-import",
+      "loader": "NeoForge",
+      "loaderVersion": "21.1.265",
+      "imageSha256": "209e6e3bc3262580c0f847adb7495aee6f0ea7923f6b152b4d83005397674762",
+      "manifest": "packs/beyond-the-map/manifest.json",
+      "manifestSha256": "9fb30045d05c8466cf5d6f7787444f9f893ab4a175495d471a1a63d474c0265f"
+    },
+    {
+      "name": "Ванила + Sodium",
+      "genre": "Классическое выживание",
+      "lines": [
+        "Ванила",
+        "+ Sodium"
+      ],
+      "version": "Sodium 0.8.15",
+      "color": "#99d89b",
+      "description": "Знакомый мир Minecraft с оптимизацией графики. Твои миры из версии 0.4.0 доступны здесь.",
+      "image": "art/vanilla.png",
+      "kind": "sodium",
+      "id": "vanilla-sodium",
+      "minecraft": "1.21.1",
+      "status": "managed",
+      "loader": "NeoForge",
+      "loaderVersion": "21.1.265",
+      "imageSha256": "bf69582b465d9e2f4a735da786d98082bf6bd26994c4ddea7819a7d48fbf7c8b"
+    }
+  ]
+}
