@@ -9,7 +9,7 @@
       ],
       "genre": "Магия и приключения",
       "description": "Изучи тайны тауматургии и реши судьбу мира, в котором Завеса становится всё тоньше.",
-      "version": "0.9.6-rc.7",
+      "version": "0.9.6-rc.1",
       "color": "#d7adff",
       "image": "art/whispers.png",
       "id": "whispers-of-the-arcane",
@@ -20,7 +20,7 @@
       "loader": "NeoForge",
       "loaderVersion": "21.1.265",
       "manifest": "packs/whispers-of-the-arcane/manifest.json",
-      "manifestSha256": "3c0b78a3bc4a09091972b5f9a022c7e8773f271e360430becd003751916296d5"
+      "manifestSha256": "fe73d380ddaeb2aaaa71dfeb70374d43955f5174314cd36e991a0600fb097e4d"
     },
     {
       "name": "Hearth & Hatchlings",
