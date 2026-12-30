@@ -14,8 +14,13 @@
       "image": "art/whispers.png",
       "id": "whispers-of-the-arcane",
       "minecraft": "1.21.1",
-      "status": "planned",
-      "imageSha256": "d203c55822b89a356e7eae8c28c53d7f911a8cc7fd1d3469d676c22dc49d485d"
+      "status": "local-import",
+      "imageSha256": "d203c55822b89a356e7eae8c28c53d7f911a8cc7fd1d3469d676c22dc49d485d",
+      "kind": "whispers",
+      "loader": "NeoForge",
+      "loaderVersion": "21.1.265",
+      "manifest": "packs/whispers-of-the-arcane/manifest.json",
+      "manifestSha256": "3c0b78a3bc4a09091972b5f9a022c7e8773f271e360430becd003751916296d5"
     },
     {
       "name": "Hearth & Hatchlings",
