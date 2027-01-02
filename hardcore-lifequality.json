@@ -1,0 +1,482 @@
+{
+  "archive": "6821c50730435155f0ffc435282df9a580ce00c22d6c88e7e11634ad4b57c40b",
+  "files": [
+    {
+      "projectID": 250419,
+      "fileID": 8993539,
+      "dir": "mods",
+      "file": "EnchantmentDescriptions-neoforge-MC26.3-26.3.0.2.jar",
+      "size": 79813,
+      "hash": "bd321d6cb2af7051dccca5292f4e02cdc40d6f8a63262fae75fd9162fdb65b8a",
+      "sha512": "89e2f14bdb907931b89c6dfc11d0afeec3251101f0e9bae2050b24fd7a54d10c97485f493a1f019f3008e36e7ef6184e7dc944e702ad441170162e77256be2d0"
+    },
+    {
+      "projectID": 1748961,
+      "fileID": 10789077,
+      "dir": "mods",
+      "file": "diorama-0.17.0-neoforge-26.3.jar",
+      "size": 2203554,
+      "hash": "8c95ada6421956efa5edce25336d2dcf5ab1910ae40e3a87893dd5474427517c",
+      "sha512": "c53879be577e9390c8d5bbaddc503d0003cc5259a9ab7d4fbbfe8688b8157afea8d993dd623e53fcbd5e895d780bed52d29b1f7ef20e10060b219440ed5f3d02"
+    },
+    {
+      "projectID": 844662,
+      "fileID": 10460908,
+      "dir": "mods",
+      "file": "entity_model_features-3.3.17-26.3-neoforge.jar",
+      "size": 689735,
+      "hash": "0c47f7b050cdb7218cfb5ef34941a38633189af04f66e14df889bf6d42837ad5",
+      "sha512": "45fc6e730f8d60b5941c48bfdefda552757ead915a40f398b1528395755b29a66c321fe0b61c0deb99996f94076bf711c8d804c4d6e1d0c2d91b42164964b84d"
+    },
+    {
+      "projectID": 256717,
+      "fileID": 8897017,
+      "dir": "mods",
+      "file": "Clumps-neoforge-26.3-26.3.2.jar",
+      "size": 18766,
+      "hash": "18d65f554984a81a4dfe5f5e4038298ae02e6d8cc66870469305e8fae2a1fb79",
+      "sha512": "710ac1f2ac8f2f6d39b6a4f56a7b0159a32bb64d3ff8337e20fca9eb991b32df54d38c7c0c1e3487a7c220bde80988def8562925fbc5dc5e2c94134244f41b4a"
+    },
+    {
+      "projectID": 1500024,
+      "fileID": 9352743,
+      "dir": "resourcepacks",
+      "file": "sunbathing-v1.14.zip",
+      "size": 336341,
+      "hash": "901afa774556000636ac7d4e1de4e6a89164f533abafd37d124b5af1ce70f511",
+      "sha512": "4a38321d7cc07d85c2707b684dbf58442b93e5cbbea1037d1237008916755b1b7a1620978aa70b3225b95691d1d50cd567d97b822778e79c1f80d58751827a5e"
+    },
+    {
+      "projectID": 1514754,
+      "fileID": 8906596,
+      "dir": "resourcepacks",
+      "file": "Fresh Sun.zip",
+      "size": 2045,
+      "hash": "62cf4e8d8b9f342f854ba884e370c6855a9e1a9fa00e73ff76a05f471d9fa55e",
+      "sha512": "3df80675e320b7d0c7c3880d4cfcb5b03753db600eacf9b7858696db14f5d4897e1a3093aa0772cd7e0c4f9a61e521d129297de14277f51a6c9d93e4337a5ffd"
+    },
+    {
+      "projectID": 531761,
+      "fileID": 10032253,
+      "dir": "mods",
+      "file": "balm-neoforge-26.3-26.3.0.4.jar",
+      "size": 1191270,
+      "hash": "25ddb7c650746380bd7f76eb6b04afe9e144d4d7c0f7e53756e2874c25daf5b0",
+      "sha512": "f778be18bc029672951b5f0143cb17721eca0b4e0b33bc4f06305d245985685751ddc1957d48237fab6e472981f6cda83e433167d4cdfe033175921f87095112"
+    },
+    {
+      "projectID": 274036,
+      "fileID": 8893519,
+      "dir": "mods",
+      "file": "hardcorerevival-neoforge-26.3-26.3.0.1.jar",
+      "size": 367429,
+      "hash": "4cef6bf4dc9d157c1a74103db6c1f23ea5825e737b160fe365ce43b79bdc562b",
+      "sha512": "5f41ff48c0c8497a7df9f2b1bbd53590dd6a608d0c73cf59b1a4578707cac089650a33d3b992243af1d02930f5695cc8019d36e3cca3281ac906e11eccaa9c30"
+    },
+    {
+      "projectID": 759541,
+      "fileID": 9003006,
+      "dir": "shaderpacks",
+      "file": "Noble v1.9.9.zip",
+      "size": 16823335,
+      "hash": "1bf8e45454dd72817507f37d6ea2a03b140e6e8a493d96db498797e431d0aae1",
+      "sha512": "737d87aebd18aa594b43f5f7ea3cbabb88d99de7d9ea2a2abbd493dcc5e8fd80ffa88044fabc746b73a6353db0c443473686f9c48946bc3ba965f0a0b2cd8862"
+    },
+    {
+      "projectID": 60089,
+      "fileID": 8890228,
+      "dir": "mods",
+      "file": "MouseTweaks-neoforge-mc26.3-2.31.jar",
+      "size": 74133,
+      "hash": "e9ec08badec2e36f875a6b001b456284a40e337f6f224e85c7373770bce8103f",
+      "sha512": "93e7ac34bbc15de635073722054b11fed3981e0f39954286e8a57214ce5ce007e5562882cb81cd230c8ea49970970c84548cfc598332c539777986090b090798"
+    },
+    {
+      "projectID": 322506,
+      "fileID": 10465630,
+      "dir": "shaderpacks",
+      "file": "BSL_v10.1.10.zip",
+      "size": 1137708,
+      "hash": "4a4d282e0adbabc5d4eb6dfabc53c035ddbbf237e1f27fa784d840cb4a8923a9",
+      "sha512": "006d309d1283ba95da1f8b6f85f882c8558e33c44f32b625b4e68a0002179b76d99181716d20081239e221f78e66787c395828abc81b0f28080e89895db8b277"
+    },
+    {
+      "projectID": 429235,
+      "fileID": 7806039,
+      "dir": "mods",
+      "file": "ferritecore-9.0.0-neoforge.jar",
+      "size": 71947,
+      "hash": "a3292dadb1caf7ad220d3a4b68abff2ad58592ddd372160f9cf66c57d159b539",
+      "sha512": "e96a99ac5539f56a1f4cd109d62b668ebd5283f0068491ede956f52e67023beba7abe2e40021499352ffc41ead950bebcabce7792352249a1b45c5dccb3cf99c"
+    },
+    {
+      "projectID": 1087342,
+      "fileID": 9816808,
+      "dir": "resourcepacks",
+      "file": "6Immersive8_6Interfaces8.zip",
+      "size": 1184294,
+      "hash": "5ba0bd517e9b70ab91fbb2e63ac94413fa7f2a2d206351b16dff4198e5acf61d",
+      "sha512": "d2a3825d9218bf2c53726983d51f0d559c12c99aec37631850f03087f623d28433b98b19d447f51d47556bf3e9b4e31721581a9e834640037aa2ec98eb3c7bb4"
+    },
+    {
+      "projectID": 1689768,
+      "fileID": 10459388,
+      "dir": "mods",
+      "file": "mezz_config-26.3-neoforge-0.7.6-standalone.jar",
+      "size": 347855,
+      "hash": "bbcd5f16329fe9dc7162940ad728ca37d37123a1688a177cd08e13844ff221a5",
+      "sha512": "afafecae67aa50d6cebdbe4c40928734365f327626f5bab8b41c79de257f3b83c0c589a50b44c10d6e8288a0fe452da8e2621fc9da08b951001d1060216d6fe6"
+    },
+    {
+      "projectID": 1113130,
+      "fileID": 10212689,
+      "dir": "shaderpacks",
+      "file": "Mellow-v3.5.1.zip",
+      "size": 1973313,
+      "hash": "6bc01807b1b7792d9bbbebea33dae7d8ee7154d505e8209ae288246b8d9dcc81",
+      "sha512": "62a1892563f27fc1ae66e047d52f2b9979c7a67c5dab3ad14089aac721f840d3f663e5b7903de0b21fe3c1798eb5eb698b867483cc32f405153803ee05e898c6"
+    },
+    {
+      "projectID": 921717,
+      "fileID": 7296591,
+      "dir": "shaderpacks",
+      "file": "Spooklementary_v2.0.4.zip",
+      "size": 558206,
+      "hash": "34ae1317940876f42272e3fd8f9ec2be97b2cdfe2eb8aeaf7bf971304d1a168d",
+      "sha512": "64d6e2442253bbe016ba88cb347884b34e261deed846b96185d33dd9e9c3e79706a3ef4aa6b563793951e02edfff6349a3fb7f72c9574b49f3e7a07f39eaa6f9"
+    },
+    {
+      "projectID": 394468,
+      "fileID": 10105304,
+      "dir": "mods",
+      "file": "sodium-neoforge-0.9.4-mc26.3.jar",
+      "size": 1213088,
+      "hash": "9410909a8010ce250005bfb671ea89e623e3553c64a2f47785aabc26d1aaf916",
+      "sha512": "d561955f235aeda5cf2ed975ab11d9040c6b0c7422945b476fd6f3911b6ac23a795cea4f898273568dc82b85d59073c10db2044e0c09889171cb8eec61c26f63"
+    },
+    {
+      "projectID": 1017185,
+      "fileID": 10318740,
+      "dir": "shaderpacks",
+      "file": "LegendaryAtmosphere_v3.5.zip",
+      "size": 1207947,
+      "hash": "782a13404943d42f800f1493a9f4a3706c62bc34384b6fff45af03f9c28d9793",
+      "sha512": "b131308bedef12cd8885485b75f2bc4ec00dc9aa3920213a7a41f7b14f3f310b5f4027ba1f913aafaa279ef2524dde989f380105076beb76d7209d75e6b2e425"
+    },
+    {
+      "projectID": 254284,
+      "fileID": 9254840,
+      "dir": "mods",
+      "file": "AmbientSounds_NEOFORGE_v6.3.11_mc26.3.jar",
+      "size": 84817294,
+      "hash": "a49c67677aa5964ea5afbfb7613bbc8e01743399560f7b6d405cd2794d43d48d",
+      "sha512": "abf968e98044e9b03bc58720909641e5c6ff303e95f3b7eb18ca46dfda8e7028a3fa4a65a93288a93d0dde2145c5bae6d660fade9461f438b371b54b644544d3"
+    },
+    {
+      "projectID": 978510,
+      "fileID": 7098603,
+      "dir": "shaderpacks",
+      "file": "Skygleam Shaders V3.1.zip",
+      "size": 1054811,
+      "hash": "8cde9f45071193eab7e346f20ec695754a40d3398fcf153f47dd8a397e5166ef",
+      "sha512": "8f6364bb8bcfd19d51dc42a42298f61e69a20327347596870c815eb2f098818ae12f60ada76a6763372aba62d0604c8b38ac8877daf583d72bd9e852f28c85e4"
+    },
+    {
+      "projectID": 495476,
+      "fileID": 9807480,
+      "dir": "mods",
+      "file": "puzzleslib-v26.3.19-mc26.3.x-neoforge.jar",
+      "size": 1040294,
+      "hash": "cb1925507a7f5d3b6620f96ef8f239acae4c46dddf29d62b24488afd36c33903",
+      "sha512": "0848c8836fa7c04c5bc8c1f06855cb9255154dd05a0467e5d59ea617d0b4bda7a97d63cc890a2e0820fe5fd66367860d5a6c03d6218e8b576500b65f831383cb"
+    },
+    {
+      "projectID": 1766246,
+      "fileID": 10451237,
+      "dir": "mods",
+      "file": "libliblib-universal-1.2.0.jar",
+      "size": 41720,
+      "hash": "cfc8c17608a0e8ac8c4970a5c580f9cf593ed590f3138c9476ecf49c285beae3",
+      "sha512": "3cac1a5884bbf81a40f96370dca8abdfb819b5ab44f0b3f6d9f35d10cf9fa35e03a7c66357fc9fe99137471cc736d018904b1d6d82efe23f27f3d8b6a5c69f74"
+    },
+    {
+      "projectID": 738663,
+      "fileID": 9563289,
+      "dir": "mods",
+      "file": "nerb-neoforge-0.6.2-26.3.jar",
+      "size": 40450,
+      "hash": "245a35597c42bfb7bfce2ab0f785ea60fe4706af58264f268c043b21d61edb81",
+      "sha512": "ac2fb952901cfca71d6c6befb72d51dd64fadfb183daef6ea33f2f2655c3dcb4b4e72c2e074b4c2d9bbdeb5824d2474385651802116872448c1e102f5b97edd5"
+    },
+    {
+      "projectID": 436482,
+      "fileID": 8888122,
+      "dir": "resourcepacks",
+      "file": "Faithful 32x - 26.3.zip",
+      "size": 13116019,
+      "hash": "596035002e8c369ca673b5b922cd532a38a2aaabe80f317f5ac4d5c7680c7bf2",
+      "sha512": "e90ec63af7f239dbb99aa20c98b23d830e76898f65d3e31b7f0b53bb36db12dcd8c38d6930c743237c9c3db7bf708423fa1d1b2fd497dd6c281dbe216b779db9"
+    },
+    {
+      "projectID": 455508,
+      "fileID": 10072781,
+      "dir": "mods",
+      "file": "iris-neoforge-1.12.3-mc26.3.jar",
+      "size": 3184514,
+      "hash": "368430e3870eea6e6a19c33bf369dc00519364cd40abed9ef342a1e278891abf",
+      "sha512": "ddb645ad3e4329cc68483fde2b50856b164d56cf4e9907e9ed87b13c0e75ab3a2a088e9155040885213fcaec54d6c600a5139ca333f444483aaea998b8ce579c"
+    },
+    {
+      "projectID": 610844,
+      "fileID": 10791474,
+      "dir": "shaderpacks",
+      "file": "Bliss_v3.0.0_-Chocapic13_Shaders_edit.zip",
+      "size": 1976323,
+      "hash": "f34a902beb8a1224adcddb5fe53d3f311de5b35192e049905bf8a297f7e32bfc",
+      "sha512": "8c9fc6a8569b126212a8be73304be894f4f3c995163608387383e22a2696ee5cfd8240cdc3140e09da608ec0cb478cb15ee4e872301d3247faa644822a4b226d"
+    },
+    {
+      "projectID": 240630,
+      "fileID": 9452610,
+      "dir": "mods",
+      "file": "JustEnoughResources-NeoForge-26.3-1.11.0.64.jar",
+      "size": 275796,
+      "hash": "b88153a6d5eac9be7d6e741be571682b7fa7d3300b2755468356b623cf7722e5",
+      "sha512": "8c3cf3722a584c62789367efa8668d2fcfc913ab6ede1dca8477b766fcfee11baf091f24dc7011c50415001ff476b64e3b033dedf1e32b158edfc75f84703ecd"
+    },
+    {
+      "projectID": 349116,
+      "fileID": 10255347,
+      "dir": "resourcepacks",
+      "file": "Default-Dark-Mode-26.3-2026.12.0.zip",
+      "size": 763314,
+      "hash": "8e22243363b5a095a2ace23218946f2779aec4adb7fe40b31dc0defb6f9c45a6",
+      "sha512": "b46891b35b4c6e6c38d1d6684a0c03af0cfcfbf9cc64ab50ec98d1740f471447d13603de775da9f056e4d28527377c9fb62c06a43a52f74a9607f3c0bca11946"
+    },
+    {
+      "projectID": 1756387,
+      "fileID": 9327802,
+      "dir": "mods",
+      "file": "dioramamaps-0.1.1+26.3.jar",
+      "size": 123793,
+      "hash": "5303cb82334767df8952e31e828ef748e785b8479844a686afe06704279f7d8f",
+      "sha512": "0bc56211dd27ccc1cd2ba1b0a4124d15d10a68f15dd89c20e282cd2fb97853e4f02bd0a48669efae479e07b15bd5b1f45eeb6da8974b6249d9576983563d72c8"
+    },
+    {
+      "projectID": 1462750,
+      "fileID": 10813531,
+      "dir": "shaderpacks",
+      "file": "Aurora-Fantasy.5.7.1.zip",
+      "size": 12088430,
+      "hash": "49825af5612615adfb795472af3d1f7d4ed7af03eb97c98db98e3c4a453bf89a",
+      "sha512": "5af94937bd1626053efb5978912553e224596b1d981c1a3eefe9ddd901464ac4f2d849fa6e9596d26f499cf646ce0ce34e73be3141d79cb1b1bbf931f3dad15e"
+    },
+    {
+      "projectID": 495267,
+      "fileID": 10313428,
+      "dir": "mods",
+      "file": "InventoryProfilesNext-neoforge-26.3-2.3.9.jar",
+      "size": 1447054,
+      "hash": "32bf42097cf1981572f904b067b9008b4112524080da244a23ceef306d7133fb",
+      "sha512": "1d6575e5eb998a8fb6b858fbc7bd3ab7f349d97855b45655527e2b67f86cc92e25ef812c05474e1c85f70836448618d66c7767cd82106799a9493c42e4c11f28"
+    },
+    {
+      "projectID": 324717,
+      "fileID": 9042207,
+      "dir": "mods",
+      "file": "Jade-mc26.3-NeoForge-26.3.5.jar",
+      "size": 1084541,
+      "hash": "c981ed9ad46613d0805dd10a435190d92e6850a61df3c5f4f6d653e24ef0b712",
+      "sha512": "32219fb2a8b004d027179bdf2707647be4c08ab374ca5204432d63601e7e4cbc4f4574273289bb867a8afa476db63a69a5a0d08746e9bc134d52eb41489e3add"
+    },
+    {
+      "projectID": 1312687,
+      "fileID": 9255112,
+      "dir": "shaderpacks",
+      "file": "photon_v1.4.zip",
+      "size": 3857333,
+      "hash": "da0929b38f5fd99befaaa8cd141cbf60e1fad05b92d916d0eeeee7c79f86c0fd",
+      "sha512": "2dec87084dccf91a72a06235ecbfb3627f066699b5f70583f06077cba61433aedbfa6af28eb68bf1cdc726149cc3d9a587517cfab59e6a24e9d6a40b6874d655"
+    },
+    {
+      "projectID": 453763,
+      "fileID": 10573917,
+      "dir": "resourcepacks",
+      "file": "FreshAnimations_v1.11.3_26.1.zip",
+      "size": 796102,
+      "hash": "5bfd33ea9e9bcb919ce5da89929b64556c79a6a57be1a3d4a96072a5e92c8383",
+      "sha512": "d96aee238767a05f3b8cd1da1f27ecbc5b237bbbcc9b2f136361c6fc7180b48b288fdb06c555db6a43d6a0a848be0592878c1b2dcd63d941b29ca867801ee353"
+    },
+    {
+      "projectID": 520110,
+      "fileID": 9134438,
+      "dir": "mods",
+      "file": "Iceberg-26.3-neoforge-1.4.3.2.jar",
+      "size": 165630,
+      "hash": "dc5ffd20a2dc1f582c21ecd48f117a68677dbcb7afb554bbcfbd1c1916d6a98c",
+      "sha512": "613b90f0a976b5fae2493b7d4502f1fea311738c358762d16b68e8184f0794b722714133f164f3ad22360f29ba55d747d4c6d1fbe778a18fa2a2dbf0b53cbd53"
+    },
+    {
+      "projectID": 1481177,
+      "fileID": 10507922,
+      "dir": "shaderpacks",
+      "file": "Lumina_Event_Horizon.v1.4.1.zip",
+      "size": 510747,
+      "hash": "ca06b69fc178596455b683cf3e05cc45b168334cb4a9ff58931252af1c76621a",
+      "sha512": "3bf4fe87131af147c7d9f2228d5c12f925d35489b6f5ffb08ce91bb1b26f0820c7ebf766c23e998e126289b1264e1695ec648d7f745714ba431ec53f2c7b57c9"
+    },
+    {
+      "projectID": 679177,
+      "fileID": 10313195,
+      "dir": "mods",
+      "file": "libIPN-neoforge-26.3-6.10.0.jar",
+      "size": 7778918,
+      "hash": "08c9769d5b3f73562cc49c2506a55ccc89c08488476846424e9692741b23d286",
+      "sha512": "9875d00e480554949c82869ccece17cabde413e1cd1fc367f0ef76a19aca8c006b9dddc16c9ca280651b49983f08b5d4ee4492d9ecf10d165e090e7ef65d0727"
+    },
+    {
+      "projectID": 1548480,
+      "fileID": 10052726,
+      "dir": "mods",
+      "file": "stellara-neoforge-26.3-0.1.5.1.jar",
+      "size": 187437,
+      "hash": "5dad1ea2a190ead0e4788c23bd1348a30485712a8ae32d43150845731b13da74",
+      "sha512": "6f30acad21de5800a91b051b628c6aca696894723978501b480ea87f33ed271ac342628d1265ee4ba4990db91eeab65d4d400756f00692c23bfc3a48bc69510a"
+    },
+    {
+      "projectID": 1248172,
+      "fileID": 10465129,
+      "dir": "shaderpacks",
+      "file": "Reverie-v1.1.zip",
+      "size": 4245418,
+      "hash": "470cd35cf03c8a023df1ddb3b22149640024e472dd72d9ac8a2d6561537030b6",
+      "sha512": "d739e24de6c9c0bdd071e4fe283e4856b363ecd1f9a7386f9bd68d988a5e3d323f8426c30d0343075c041a9c9d6a1290b261e4f0a8dcb95cb578b7d861096b31"
+    },
+    {
+      "projectID": 238222,
+      "fileID": 9885462,
+      "dir": "mods",
+      "file": "jei-26.3-neoforge-31.24.0.132.jar",
+      "size": 7118801,
+      "hash": "a147aadebcbd92d4cd5b103fd315c89ebe65b7bb57a291ae1b4134d0e3a0505c",
+      "sha512": "031f55212baffaec405781927436836a4eb35576adbabc972b5f3f586a3820ca20f07a1121ba22e64cd104401d18fca5a73e3dba1adcd80e10af9c00529f4a8e"
+    },
+    {
+      "projectID": 1023259,
+      "fileID": 8960730,
+      "dir": "mods",
+      "file": "PrickleMC-neoforge-MC26.3-26.3.0.2.jar",
+      "size": 82319,
+      "hash": "e89766f7b4a75d3bd828aadd56479a0ec674cc23cf60e66b6fe95a98b9bbefd8",
+      "sha512": "8ae95d179ce5ca43cd0b44b4ad4c52d6008193bc53913807767a6095e0b0397dcb9f8eb455635151fb72a5271614cb28f02fc463b7e37ddd2a9f1618d3496862"
+    },
+    {
+      "projectID": 1500089,
+      "fileID": 8984807,
+      "dir": "mods",
+      "file": "WeatherRefind-neoforge-26.3-v2.0.jar",
+      "size": 36386,
+      "hash": "810a351bc933fd28c656665f763d89c817f6f62a15607de1b4b52b93d5d1ada8",
+      "sha512": "1669d6949a348bbbfe210d7d65fc4cc7d39c537b832863743495e97716c65268fe4c7cc76df57e7e15c9737739dbe4c3e42a8812777abfb2d384b8fbab0ef0ba"
+    },
+    {
+      "projectID": 916747,
+      "fileID": 9742092,
+      "dir": "mods",
+      "file": "shatterlib-neoforge-0.7.0-beta.6-26.3.jar",
+      "size": 422224,
+      "hash": "2e93d4699cb87770aef737180f218fed725d9803395eb5f2b298b933a9068039",
+      "sha512": "19caa4ffb43eafc0af74a41a83393492d710104ae15719d8c599cf295a9963616c094f47adcea7b8d6bf8f26dd382c876c59dbf80903a1485c97de00b4f16df3"
+    },
+    {
+      "projectID": 568563,
+      "fileID": 10460510,
+      "dir": "mods",
+      "file": "entity_texture_features-7.2.11-26.3-neoforge.jar",
+      "size": 831041,
+      "hash": "181cc09e761c15d2722b6c8a011d4a55d1b9f55bdc3ddc0a793e774736cdd311",
+      "sha512": "cbb389e77c98743593f1932ffb761e42ea5a5df96b5b1387ac4b22636804e38243f6cecaa6f04b60c8d85d0e49863eec1964506af07add57c919af385535463f"
+    },
+    {
+      "projectID": 678384,
+      "fileID": 10473712,
+      "dir": "shaderpacks",
+      "file": "Solas-Shader-V3.10.zip",
+      "size": 1274622,
+      "hash": "4e0bc08156bf8b1770b93889709ad5e7e67c591a96a0d255aee5caa3c9954cb2",
+      "sha512": "f08349c5e0887c44b2163878ac4c0b40acb7712cbf8b7ff85f184a441123831c147beaeda4b2aa92f095e2c87ecb6803a5541b2673e0dd17fc49c4a0715dc6a7"
+    },
+    {
+      "projectID": 1353097,
+      "fileID": 8603484,
+      "dir": "shaderpacks",
+      "file": "Luminara Shader 1.5.zip",
+      "size": 6355139,
+      "hash": "1b7f172e5b6bb78786f21aaea4d23c0e9babc5b192e5294c74d682c60e6509d6",
+      "sha512": "34fce472fda0e64d2ed1be93dbca6489c7d18c41e5f2a2d0933e5ef0f535d3fa08c341e41d437856cba5965976c37f886675c480ed2b385a8332324cff1dc073"
+    },
+    {
+      "projectID": 448233,
+      "fileID": 10144429,
+      "dir": "mods",
+      "file": "entityculling-neoforge-1.12.3-mc26.3.jar",
+      "size": 1515209,
+      "hash": "7c9b8c30f983d5a13e91cfcf3d3f157fc566668b1176562074f4d4a9e51e72ee",
+      "sha512": "7b1e083dada8c5366af0694674325a8b648e5fba120f8344524c4b1a1c80e32d82d3517345177fbf5e51b470bbb74456b0a4fb5ab6f2f2afc2d32e67093c2092"
+    },
+    {
+      "projectID": 248787,
+      "fileID": 8907904,
+      "dir": "mods",
+      "file": "appleskin-neoforge-mc26.3-3.0.10.jar",
+      "size": 80755,
+      "hash": "1b12ae7b7f129821957c33c6efee0ff1da25af1c4ed8b1f1fa112f41244928e7",
+      "sha512": "a454c90af544a63fb904709987513122706b8b26f97bcb2d36458f99697754ae4b32d2e275c77dae9d448cfa236497e0de36677cc0c4e002f78feddbe04449ef"
+    },
+    {
+      "projectID": 521590,
+      "fileID": 8948678,
+      "dir": "mods",
+      "file": "Highlighter-26.3-neoforge-1.2.3.jar",
+      "size": 29794,
+      "hash": "63eed2eab385cdb4215e0cc1071753c3316003a45d9ea117f45344b5a7d036d7",
+      "sha512": "df63b42713a2dd3aba4b179907c8588f96426076cf2afb514af9cb3cfa9b2e9943d86f0e74918d65477cc0ce21387b5f3bf7b81db5aee37d3b21a95e9d91e46d"
+    },
+    {
+      "projectID": 348521,
+      "fileID": 10271456,
+      "dir": "mods",
+      "file": "cloth-config-neoforge-26.3.172.jar",
+      "size": 1136483,
+      "hash": "fe2b7b9d2ba13657f324cff564397f10c06c8c78303d7cd7f082e8cd58334cc9",
+      "sha512": "36a20748f056c3dbed229a8c96c752a7d67c0ef8b70af108ccc31b5ce17164fd3c796cd32f98f06e0d02ac5ed0e48e84870f8febda21189b1e7a306df229984b"
+    },
+    {
+      "projectID": 686911,
+      "fileID": 10309851,
+      "dir": "mods",
+      "file": "ImmediatelyFast-NeoForge-1.17.2-26.3.jar",
+      "size": 118157,
+      "hash": "0b205bbc103206e1beae38d289b599ca061c3e0236c99715f1f51d467e5360a1",
+      "sha512": "37bf0799de88f0fe4c259612d37a7fe570ea2cee581c0a0bb3a3ad0ddf08242e5f37a6d3a77c7bf3931abe9606b6483ecc88c60f6043c88000bf746f5a1983a1"
+    },
+    {
+      "projectID": 368320,
+      "fileID": 8954261,
+      "dir": "mods",
+      "file": "proplacer-v26.3.0-mc26.3.x+neoforge.jar",
+      "size": 40104,
+      "hash": "1a8b84fedf970b9ed750bf9540107c5ac2940b8ca1e3016da8ad58090c396549",
+      "sha512": "ae3004f29dd1722c20174cd14597daaa63ab4f8f50d93fd3ae9b266c7f071867109f64ea4f0b62705f36d312e61f46b0b306ae62c217ef7dd98e682e30803980"
+    },
+    {
+      "projectID": 257814,
+      "fileID": 9542789,
+      "dir": "mods",
+      "file": "CreativeCore_NEOFORGE_v2.14.25_mc26.3.jar",
+      "size": 1370613,
+      "hash": "4883dd58b7cee442d305ef1cd532c8b8fb80b5761dd0a3b472b2820820e7e900",
+      "sha512": "7eea81e1cc1f9cad5484af4b53ed96e70b4005e89a5850b014e24b986c852c4a2e417e987b156581c150dfea3bbecaded50763228433d8742e491301c467b9d8"
+    }
+  ]
+}

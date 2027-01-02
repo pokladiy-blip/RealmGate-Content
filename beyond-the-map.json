@@ -1,0 +1,1175 @@
+{
+  "archive": "baf544d45160b415746e68d1fcb3803ec02233b370262d56808e6067abb87d77",
+  "files": [
+    {
+      "dir": "mods",
+      "file": "immersive_gateways-neoforge-0.0.8.jar",
+      "fileID": 9877801,
+      "projectID": 1307924,
+      "size": 513631,
+      "hash": "1fe32350299faef6ed39ee918029ef71c5e9d7fed54e2475b1f5f243d1ce496c",
+      "sha512": "071d5fea2a4b2d90a516c96e648f362a14b8f055042ed331e5257395ba02f3469c85e7eb2128af6aaf3770203a6eeea4b6cfd438f18d7b4a476afad2317ff694"
+    },
+    {
+      "dir": "mods",
+      "file": "ferritecore-7.0.3-neoforge.jar",
+      "fileID": 7524151,
+      "projectID": 429235,
+      "size": 121559,
+      "hash": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
+      "sha512": "19af89a2075bb10a63884fa853ebf84b02c79dc3242430ecdad056fd764fdcde367a7303276b329df01b0736e2ef264c5d80c7dc92c6aebd244f556a230bb417"
+    },
+    {
+      "dir": "mods",
+      "file": "fallingleaves-1.21.1-2.6.0.jar",
+      "fileID": 9225531,
+      "projectID": 463155,
+      "size": 153794,
+      "hash": "bd61dea7abfbe756c9dab53ec8bcd236e3f5df2767aeaa57653e4b8e48fa8ce4",
+      "sha512": "96c300ebc2110b95c8315467ee7a5d123b9143461ebe0608e6201fe7fb18279e38b87d9fa5321640a394a8f37477c375fd98cac907b6fa9b02c4d6611c02c45c"
+    },
+    {
+      "dir": "mods",
+      "file": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
+      "fileID": 9067173,
+      "projectID": 263420,
+      "size": 2186351,
+      "hash": "d3398221b2262abfe2d394b588122e5b3fd2e4d8c4bf66a5fd357352fcf51b2e",
+      "sha512": "d56b93ddb921285624b491d6a85aba23748bec9974867399c881c257eb25a746df92a735473adf3a6875e0928a56ff78245d5238eb9207b0e45c3fec20c896dc"
+    },
+    {
+      "dir": "mods",
+      "file": "boss_checklist-neoforge-5.4.0-1.21.1.jar",
+      "fileID": 9886332,
+      "projectID": 1355708,
+      "size": 919931,
+      "hash": "87f36e6c4b75071af700f189e2cb8d885dbbfa65d6c9773316793910850f5174",
+      "sha512": "268a90d5ea77daa6bb8a9409d30849e2fd4617109b73bbb428c2c897d7976c7c882bb47e53cabaa695d5fb23b23b013e287888b0461a9b0feb9232d866d7946d"
+    },
+    {
+      "dir": "mods",
+      "file": "cupboard-1.21.1-4.2.jar",
+      "fileID": 8889050,
+      "projectID": 326652,
+      "size": 30517,
+      "hash": "5162922647fe07c7b9f446870915b57ddd0ae9dcf56b243611130fea30f2f77a",
+      "sha512": "c8e929b64464529c8d1dbbc90459926ddcd1b23cf65899fa076da2eb2e27c0dcef40b95bd266fc7328abf7bea83ddf5efd81b428459db35f2423453393abb304"
+    },
+    {
+      "dir": "mods",
+      "file": "OctoLib-NEOFORGE-0.6.3.3-1.21.jar",
+      "fileID": 9809320,
+      "projectID": 916747,
+      "size": 546125,
+      "hash": "4fce90ffca127c9a591d487e82abbb0752cc0030caf60d7150100e8ba69325f9",
+      "sha512": "f7b2b16890a5c4cc361f2b8352643d29a7608c57099136f27b3320bed0b90ec8013bc2a1ae20a165cf207f980b32557c7f770007fce44ea1cdae50b679478a8e"
+    },
+    {
+      "dir": "mods",
+      "file": "jearchaeology-1.21.1-1.2.0.jar",
+      "fileID": 7768445,
+      "projectID": 890755,
+      "size": 53509,
+      "hash": "36628748bfdd145f764d0bf7af16e1d8b336a09b31e801ec68954dc39a20f7bf",
+      "sha512": "c4218c790abf2125eb3c96606096795bab66814b7f9e4aa44f0b7dc15580faf5ddbf5497af05043ab02b7c4674f47185c7e63c403d08de862471dbb4fb49b782"
+    },
+    {
+      "dir": "mods",
+      "file": "Chunky-NeoForge-1.4.23.jar",
+      "fileID": 6383261,
+      "projectID": 485681,
+      "size": 340572,
+      "hash": "d72f235cf1f56f2c374f52c00bdda5034524b28142305a84cfc123a3f92ad274",
+      "sha512": "2db769dd723f243a21e1881e7c9f825e9c193da6f2bed454b70cb6fa9e51c57f63fdcf017c0657bbd26f7bba30815413e27c74d3c7be0783390a96ee9baa4bf7"
+    },
+    {
+      "dir": "mods",
+      "file": "carryon-neoforge-1.21.1-2.2.4.4-patched-no-slowness.jar",
+      "fileID": 8113055,
+      "projectID": 1543292,
+      "size": 358503,
+      "hash": "0c28662a125de91873052d0b36a2c99f07b0f83769666e1ed1003cf101806f4b",
+      "sha512": "cc98017337220faf97d5edb2407e75850f3f5df3ad6a2c286a9607539d26b6b657d17494396e1e3393ce3b93f702d9b4ea1b7f0a9d927eb9b9c446de09f8380c"
+    },
+    {
+      "dir": "mods",
+      "file": "polymorph-neoforge-1.1.0+1.21.1.jar",
+      "fileID": 6794589,
+      "projectID": 388800,
+      "size": 174972,
+      "hash": "bec8118978adeb052de9c4eaf9a595830621d82515a764f32f9c8a4dd52ab94b",
+      "sha512": "37358e19d8f251b7d435ea5198eded7b1361e90d5728e11fcb15aeb55786f4ee10fd8fecd14b11f34a99bd92aea01a9977c0dbc46ab6bb07af61a6c89455b6ff"
+    },
+    {
+      "dir": "mods",
+      "file": "JustEnoughProfessions-neoforge-1.21.1-4.0.5.jar",
+      "fileID": 7966681,
+      "projectID": 417645,
+      "size": 24879,
+      "hash": "b34d6bb434d507874a6ebe49d40169c26f7cad8f51c9ffea615eedb153746696",
+      "sha512": "b31f90d7ffa00fa0239e7685d21a9e3fa690f4d5039740013c467a9462f813900c389fb82c7f4505dd1ec56b8b7ff6c0d36ff45dfaac9eed4050489c82ca3e2c"
+    },
+    {
+      "dir": "mods",
+      "file": "CameraOverhaul-v2.1.2-neoforge+mc[1.21-1.21.1].jar",
+      "fileID": 8979489,
+      "projectID": 423602,
+      "size": 139528,
+      "hash": "71fc41909c6c037df1993db5a30e5d1ffbfe8e7f266b98302292b750aca48013",
+      "sha512": "d0c3aaec18536751575a47d50510685fa9bfd9f6d8dcade4031a050c20b0f1ff8e5cb8277320d968477e6726d5fbf5422a849db9dd4899b98562d0f6e07314e1"
+    },
+    {
+      "dir": "mods",
+      "file": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+      "fileID": 9067277,
+      "projectID": 317780,
+      "size": 1427078,
+      "hash": "6a42b6f01bd96b496e5fcc07d4541bad1a699d9ec8ad58ad40d5dcfe23a7d4c7",
+      "sha512": "4d2d78bc85afa002f682ef344b7284cf1baa4903cc5a11cd1d7bd260ac63952580ae717bab47079540ead633cdd5d8e4fdf230dc99a68bcb7a269500e7dada13"
+    },
+    {
+      "dir": "mods",
+      "file": "YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+      "fileID": 5954804,
+      "projectID": 1015112,
+      "size": 782160,
+      "hash": "61816c3b7c9d92c6b44f93dce87ceb0a22827f20285d5d9c4d10d519d734de04",
+      "sha512": "40513bacd13fa9860abcab507b1fc09dc51649af4b615ce466e0ec361557f02d35e6e44bea1cc17cb4120805f862aad01394eb185f46611e7be63dfd97f272df"
+    },
+    {
+      "dir": "mods",
+      "file": "t_and_t-fabric-neoforge-1.13.11.jar",
+      "fileID": 8657120,
+      "projectID": 626761,
+      "size": 3553006,
+      "hash": "270fc0d1c99e54bc15f43d64bdaac60a90cb896efc357af624988e677136440f",
+      "sha512": "7464b1556250ceee25b4b531e07f65568c98a9d26f97232c1f6016be63ff243891de8283e072981deb968ea7d8b83bdc1579ee842b6b792446f4c26a43af4b62"
+    },
+    {
+      "dir": "mods",
+      "file": "ambient-music-alkakrab-neoforge-1.21.1-0.6.0.jar",
+      "fileID": 9508139,
+      "projectID": 1702446,
+      "size": 190759630,
+      "hash": "a6655522083b6244d73369218d7391e606f64a9098f5af6e04f374b9d7743ec5",
+      "sha512": "f408768b75fe7099f261acdaf1b128c373a53c2e271d80db458e21a98882e3d4b86252dfdffd68e5544cc61c35adafdc4560b3d85f7150a735a8beecff16144c"
+    },
+    {
+      "dir": "mods",
+      "file": "lootintegration_townsandtowers-1.5.jar",
+      "fileID": 8920586,
+      "projectID": 1152732,
+      "size": 5148,
+      "hash": "4deb73d48eeea0d9d6dd401ecb342d840a4dffaca5c18b88fb6d4cebbda6159c",
+      "sha512": "a1d07713ef49aa5ac7a43c10be3d08a3a235f80b19e4f1955b8e72cc408ad7363ebe76de7a3200e7c2504dd5a6a721d31816e79fcb7e6153a94de27de7b22452"
+    },
+    {
+      "dir": "mods",
+      "file": "YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar",
+      "fileID": 6300968,
+      "projectID": 1015127,
+      "size": 398130,
+      "hash": "8005f1ea798d09fc05dad07a21ed1f393a523a718197cdbd37b1ce6d9a17e4a4",
+      "sha512": "02923a1a97eb81ec13d69bdc6b7e8b36dfb9e6f1a98adfcf103707ec3afde35831ccd4b210e9b3a9c7662541c38ea593a3d94c12171b4072ea7feafa75c95f96"
+    },
+    {
+      "dir": "mods",
+      "file": "modernfix-neoforge-5.28.0-mc1.21.1.jar",
+      "fileID": 9861439,
+      "projectID": 790626,
+      "size": 643128,
+      "hash": "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a",
+      "sha512": "360e6f10ca3c88c65d3a579a17990bb9a385221376948e69b07856f71400b283815b746b7e8c844a1cb53830a2bf34fb7d4f2f060fda46a8355f45b3a2b88d90"
+    },
+    {
+      "dir": "mods",
+      "file": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6.jar",
+      "fileID": 9467823,
+      "projectID": 962544,
+      "size": 176815,
+      "hash": "457fe8cb11b46c786b1e171ad0e000552e80e1f72cc6d48990ad2e322823390b",
+      "sha512": "ac733a77ded66c847948cae570cff178f8c1b7401983041405021044b2494c430f53b5518a5c7645565a5c612e5bed2f9e944c2681522a3261c53844fc435605"
+    },
+    {
+      "dir": "mods",
+      "file": "Controlling-neoforge-1.21.1-19.0.7.jar",
+      "fileID": 9874881,
+      "projectID": 250398,
+      "size": 77540,
+      "hash": "369bbadd4b389884dcbe84f3d9fb0133167af9bc9b37d6912f44d35c9bb62aef",
+      "sha512": "b7d2cec22a40642db9669fedd054a0277fb1f5c7750a89b5fbb3fabeae33e2a21ef1d89d1e87892c0b46fdaa4bdd4e74087bf375bf1d3f22f1492efa5406f916"
+    },
+    {
+      "dir": "mods",
+      "file": "Corgilib-NeoForge-1.21.1-5.0.0.10.jar",
+      "fileID": 9113612,
+      "projectID": 693313,
+      "size": 309788,
+      "hash": "ae720bcc5bdff1483b0bfc7502ff885b5f27e4aaef920ba23c0f6d012c390f82",
+      "sha512": "38107fc4823b54dee5107abb916231f2a9b18a1ae2947ed4c4d9e1af68e70cfa6d8a84019633074bcba478541b9723a9ed26abfb2e14b28b716180cf70efbca2"
+    },
+    {
+      "dir": "mods",
+      "file": "configured-neoforge-1.21.1-2.6.3.jar",
+      "fileID": 7276577,
+      "projectID": 457570,
+      "size": 428793,
+      "hash": "421ffd2604b5487cbdb284d1eb5d1cb8a7d28f3ff84d5b4bda25e0a579282a15",
+      "sha512": "1e5037fc7aa998d372ee22868f422e78f375a199307114493bc0a3cbd198e3c171c3d086f4f4bd063763cb35304f72f0d72867f2cd28ec83e8e27b55c8dea203"
+    },
+    {
+      "dir": "mods",
+      "file": "SodiumExtraInformation-neoforge-2.7.0.jar",
+      "fileID": 8397162,
+      "projectID": 1073022,
+      "size": 66059,
+      "hash": "0bc053c5efd8e26b59a26f4ac8084ff7080d7a08621feb610c08f8d6b9743172",
+      "sha512": "e412e333bf0671ba5eef08e4b24010dd96cad7b9e4ce038675c13304942e8922f8ca67a683e63cb00bcab4c82e98119ff6b477e7dc6f81ea9a913a51b245b1ee"
+    },
+    {
+      "dir": "mods",
+      "file": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
+      "fileID": 9752280,
+      "projectID": 448233,
+      "size": 1524256,
+      "hash": "9b4cf7678e8d3e5ee6a2110ca56d5be247c89bce28269804723f2c16c4c2f914",
+      "sha512": "03d7a4484f4d05ac8ec6dafdadac1de1b7be79580e3ccb5fadc7d04ca3285355826e5f5f9e5635543ad65197e4914d0c5f3702d4b8bdb6e0f43a752c9a8b43fa"
+    },
+    {
+      "dir": "mods",
+      "file": "appleskin-neoforge-mc1.21-3.0.9.jar",
+      "fileID": 7854442,
+      "projectID": 248787,
+      "size": 75804,
+      "hash": "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df",
+      "sha512": "f4ea46273e407334b63e262e2555c9a8204f7b5e60f23f272fbaa83ad9e88800e0ee186aca840710df2dbe0a18b37758695fef2ae1a902c10b3706e3de772937"
+    },
+    {
+      "dir": "mods",
+      "file": "Jade-1.21.1-NeoForge-15.10.6.jar",
+      "fileID": 8591319,
+      "projectID": 324717,
+      "size": 726853,
+      "hash": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810",
+      "sha512": "dad9755dce8d85d914fc4df2baa0211f13e5839a71c1925fdd01f69081a95e30a2934e6273f8b01f0169adebe7a9dae57a8d904de0c4cb36dc17369bb474f0f2"
+    },
+    {
+      "dir": "mods",
+      "file": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+      "fileID": 8109792,
+      "projectID": 955399,
+      "size": 90717,
+      "hash": "d9ea421e7449a35cf3adc41c9f740156342b7b17a08b1be843660608af7b60f9",
+      "sha512": "ec7619393b110e625e8e21508b1e4370de865f9f1262e79bba53a9ba8934c8939ad5c0184344c800fde531c650fbb810a2a02c87c3daaffe6f6eb305ff3167b5"
+    },
+    {
+      "dir": "mods",
+      "file": "InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar",
+      "fileID": 7810574,
+      "projectID": 495267,
+      "size": 1295466,
+      "hash": "05f1b8660f74f543fba61d4ce7cf8632d4c69a95b7c15b1a6fd442be2e397ca6",
+      "sha512": "521296cc7e4fa48e06eb0c00d430968c7b879946db5b02e632cc724672759ac152e11bd9d320bd09f7418edd6fe4ece521a1a2cac49d7f5687519c69a0bcbf12"
+    },
+    {
+      "dir": "mods",
+      "file": "ParticleEffects-1.7.0-1.21.1-neoforge.jar",
+      "fileID": 9721080,
+      "projectID": 1120746,
+      "size": 320362,
+      "hash": "8efaa74f7fbc30bb53138aa4da446fa72a68dbfccab58263f5235227491c625e",
+      "sha512": "096b69e3a1229e40ae4d9df4ab323fd3c6d0ba9612aa41b76ebcf97f119262e509ea3c2d51692c5e8e4627d8b6df10d9f24b37cb754c2d12f024b96300fe729e"
+    },
+    {
+      "dir": "mods",
+      "file": "chunky-offline-v1.1.0.jar",
+      "fileID": 7264569,
+      "projectID": 1369487,
+      "size": 40218,
+      "hash": "1db9a56b000a3cd6fac29f2de3a6cce31efb998bc83c33ef8226337aa898623a",
+      "sha512": "12506295bba4909b8882b8e4b8802cadb648877be1ba8dfe3f7d8f9a7dbe5cbc6ff712be7d5a3f3b54cdc4190df1be005ae8bb53ae202b40173064810ffb536e"
+    },
+    {
+      "dir": "mods",
+      "file": "bettervillage-neoforge-1.21.1-3.3.1.jar",
+      "fileID": 6593297,
+      "projectID": 525480,
+      "size": 2429558,
+      "hash": "d2b5cbad0070c977f5b5be973219481e9d0f56224eedca9c874be7c655890a3b",
+      "sha512": "f39342db2aba80b7229fb67d30b8ab91f615e76c9689fd3e471b51c2e2f8376b671b568379bc3b8aa8981ac08e53efc346d87cb67a9d52e1a4b7ea1056eb841d"
+    },
+    {
+      "dir": "mods",
+      "file": "caelus-neoforge-7.0.1+1.21.1.jar",
+      "fileID": 5694215,
+      "projectID": 308989,
+      "size": 50235,
+      "hash": "432a645557f29de159d9edde2fd109f8e3b32ff30895b4fede04ee5f1a1a682f",
+      "sha512": "3763f95304ade2bacb217828c74eeef7905a114f71d41537d56121af58c182c2685467a5afb7e03ddb3997ec3d7496bdfdf71a9946a9f33e3470393e7a13306d"
+    },
+    {
+      "dir": "mods",
+      "file": "obscure_tooltips-neoforge-1.21.1-4.2.5.jar",
+      "fileID": 8922038,
+      "projectID": 715660,
+      "size": 448989,
+      "hash": "2109a6678cf89141dc88f3fed671631cc7401148f605c1cb796c2e780537e8b3",
+      "sha512": "08c4259ff4ad3af1d146581f9cd30ac403c5e2cc410ed685f0a32227062a40363986b9c8af46423dce3240d417b9d8e139cbee1117d8eb50b1da7e0877815fa5"
+    },
+    {
+      "dir": "mods",
+      "file": "CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar",
+      "fileID": 9949478,
+      "projectID": 257814,
+      "size": 1240330,
+      "hash": "a7ca317e1ab47584c53e2071d24deece79ef0886b1ffb820d58d1e104508dd11",
+      "sha512": "e1c766c221132a5ccadd4a6b6edbef1d2181eed799029cd73a7bf36a42bf55d94f228008fb15d6a28c16b955627002ddf20fa08bee2354f54a0012a5c756e5f1"
+    },
+    {
+      "dir": "mods",
+      "file": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "fileID": 9165518,
+      "projectID": 686911,
+      "size": 368896,
+      "hash": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702",
+      "sha512": "c115cad7b060373fc597aae08c685e2d56f173b88b792a4a2c229e222f8da293b99865e9553cf716483d3c3d6a18f31c51c5dd55be22d4625ed2c962d7b94fd0"
+    },
+    {
+      "dir": "mods",
+      "file": "libIPN-neoforge-1.21.1-6.6.3.jar",
+      "fileID": 7810552,
+      "projectID": 679177,
+      "size": 626146,
+      "hash": "98f061ba69d31764fa10ab7810ca49062633e107a6b261ba3b66dc25ba5fef7b",
+      "sha512": "89383465eb8dfa296e7518dd0e6ddc1a242f4537a3183425f2319c79a3e97843ded0f5e13f86b095f2f09beacd2a1f249f554e0f4e18291209720826031a8b93"
+    },
+    {
+      "dir": "mods",
+      "file": "nerb-neoforge-0.6.2-1.21.1.jar",
+      "fileID": 9565202,
+      "projectID": 738663,
+      "size": 49982,
+      "hash": "a6bd317321332928a0e2eb011c039f1b492debda1f04fa9e25411476133a7408",
+      "sha512": "5a743ecb42bce83e473f85b8765c832e79fb77999f167b651f649cdff8b7849c39647b95cdfcd829ac320c6cf41cfa6fcfc73bbf1a4818280c281b880f5a6f8c"
+    },
+    {
+      "dir": "mods",
+      "file": "Sparkweave-NeoForge-0.510.0.jar",
+      "fileID": 6774230,
+      "projectID": 911456,
+      "size": 258538,
+      "hash": "a19fafd9d5480e4a55d2c1d933d8355232d62353c396ed2b0c270f0051a12474",
+      "sha512": "be43de58ad508ec1d658f146b820d1dee19f64097fdd19eb77b97002931f162b5961781ba4fd6245bc6b3c630fa7c904ae6c602d66adedaf61fd4d7719a0ade9"
+    },
+    {
+      "dir": "mods",
+      "file": "libraryferret-neoforge-1.21.1-4.0.0.jar",
+      "fileID": 6118136,
+      "projectID": 522351,
+      "size": 139416,
+      "hash": "b0e9aed25266ad91e66bda1067c0d5cd531c0853af2ade17d70f972751e74f63",
+      "sha512": "a05f8f49dfb1bb96faea92d4cb7033bbe07519a6e5dc7ff385e2f29859d352c74f4a9fb32f43c5c3d2cfae3ea380a2e91fded4c8ec2eb686c627c31a7d8cea89"
+    },
+    {
+      "dir": "mods",
+      "file": "farmerd_naturalist_compat-0.2-1.21.1.jar",
+      "fileID": 8555764,
+      "projectID": 1236964,
+      "size": 53765,
+      "hash": "91a52bbfa9fa86ac01acfb641bf7bf05816cc4293f9677e67ec34ee26bb0a772",
+      "sha512": "8a3f8af8f8d3d91426301e67bc6bfe3c01b261780f54b0f5a9b94e061c3bebc9e14e2aa20c7121db61a57e7bd8cb3b92192b4756c34b31f32b2a55250c15e95d"
+    },
+    {
+      "dir": "mods",
+      "file": "rarcompat-1.21-0.9.7.jar",
+      "fileID": 6879980,
+      "projectID": 1100379,
+      "size": 451470,
+      "hash": "fcbe35d8d6c44f72dcf467deb54c5fb9e5d6be725a79413f9f45354460553149",
+      "sha512": "a4cacdde7db4b8eace4e50bfead8c17a69250e928169c667dff3bd32188b997a6c7434b6dd16b7d82664e1aabaec96b316645af5869283647b0416c7c216b999"
+    },
+    {
+      "dir": "mods",
+      "file": "YungsExtras-1.21.1-NeoForge-5.1.1.jar",
+      "fileID": 5812546,
+      "projectID": 1015146,
+      "size": 198183,
+      "hash": "0cd26474e514f5dc3114aaf5ec7e049bcd285f0c5db191bb45223193f35df70d",
+      "sha512": "d4ef831a034977abdcaec40a7662adbc37c32cf141c68245250da501f6ada2ce193c5351166fbcf2ffb1c452b60bfca8ac578963332aa4a1b523e43912b8cb8c"
+    },
+    {
+      "dir": "mods",
+      "file": "Placebo-1.21.1-9.9.4.jar",
+      "fileID": 9153039,
+      "projectID": 283644,
+      "size": 326063,
+      "hash": "d8952c019d6e54befe37155bc9876985ec57bf73dd33872115c7a65ac6bceba0",
+      "sha512": "4f3a9c5974132f3638c262c56b0c2886df2bc58027c961aa11d06d0ae2e608b63f24f949b2f8c240989e2a1bfe303fd237c5f2d49269453ad6c2ff1f85f2c648"
+    },
+    {
+      "dir": "mods",
+      "file": "notenoughcrashes-neoforge-4.4.9+1.21.1.jar",
+      "fileID": 6598103,
+      "projectID": 442354,
+      "size": 598916,
+      "hash": "5e26339287e4cd21e1be00d52088e3b5f0cab176eac967acd7404115c6ecd22f",
+      "sha512": "912c31c6e806e457a501742d668b82b70f03d5cdbb722f09da27ba19f3408f236b1704ccf9ed4a2bee82cc272ba78671bfe1fd8b46baefef1ac4ee56d703f04f"
+    },
+    {
+      "dir": "mods",
+      "file": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+      "fileID": 9331322,
+      "projectID": 495476,
+      "size": 1451120,
+      "hash": "cb02de7e1d4a133746ec7b43a64eddc2cb621122cdc49e134a15272f456c31f2",
+      "sha512": "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484"
+    },
+    {
+      "dir": "mods",
+      "file": "supplementaries-1.21.1-4.1.4-neoforge.jar",
+      "fileID": 9724360,
+      "projectID": 412082,
+      "size": 13944698,
+      "hash": "04bf0c80070fdcafd4dfc2f8a259d32ec7abc7c31b7667e00d01d67e77d5c7f0",
+      "sha512": "13bee8c952bdcd3ad646da308b0b919be4bb35e19e33481cb9281d67279e63a638213a7064c0528709e4aceec2dea197ea360f0b4b83702e65b28f597bee7e96"
+    },
+    {
+      "dir": "mods",
+      "file": "architectury-13.0.12-neoforge.jar",
+      "fileID": 9608861,
+      "projectID": 419699,
+      "size": 584731,
+      "hash": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0",
+      "sha512": "286127f99708d1e2723e1dcc9104ebcab258f04db92040fc2394e5b7faf36d731ef3b84e592d94ec0d0f7f899eca84f806b1e012223da4894d4d8af5030ffe0f"
+    },
+    {
+      "dir": "mods",
+      "file": "LibX-1.21.1-6.0.9.jar",
+      "fileID": 7446147,
+      "projectID": 412525,
+      "size": 1259776,
+      "hash": "c19b085cf70dbdb5e17ba8530de0e5e1b08b0d6f2c8282b719d75fd31254b2ca",
+      "sha512": "6d80cb2457454c9b4177bc0ce71769332e8da953c87eac1d86ee3b8c1a21fd5bf02e704ca70b1d7a5057800a278112d663d3384ce420240ba0833a5db45b7056"
+    },
+    {
+      "dir": "mods",
+      "file": "fragmentum-5.5.0-1.21.1-neoforge.jar",
+      "fileID": 9938083,
+      "projectID": 1123977,
+      "size": 8063221,
+      "hash": "39cd62eff870c62040b1c4e4dd880bf83ba1cde6fc63826eda4cfc52f5993c78",
+      "sha512": "6f6ccf3589e02e9897fe03a7cb6546258f31e497b4eea6096415d7f358d1af0e6da9a68d84eb51db39d908c93ee6dfab7070d51cae8917be49baa93277cf0fa8"
+    },
+    {
+      "dir": "mods",
+      "file": "YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar",
+      "fileID": 5924482,
+      "projectID": 1015123,
+      "size": 795839,
+      "hash": "a0d57b78c7a1891796f342b1f09c214bc27bedf0a3a894f029dfdb2db9f813d0",
+      "sha512": "eca4233e874a55886c63d2111b8685d479771d3627bad2922582e65b78c51ba74733dc4624aabf91f2a2178a940a72d9209ae33eef74e34f84f07d62256709d9"
+    },
+    {
+      "dir": "mods",
+      "file": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+      "fileID": 6467772,
+      "projectID": 714059,
+      "size": 341009,
+      "hash": "25b4f3502d25c535004acd4a9420272fff01d2f1e2df352239fec93fdab005d4",
+      "sha512": "8e4ccc37732b3f5190e7e98df34dbc1339fe614494fcabf1aeaeab9ad8e5993522964b51be31882000c08c48a6d0096b5458364415bb81f2b2b775a7daf2eb87"
+    },
+    {
+      "dir": "mods",
+      "file": "konkrete_neoforge_1.9.9_MC_1.21.jar",
+      "fileID": 5453385,
+      "projectID": 410295,
+      "size": 618842,
+      "hash": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd",
+      "sha512": "378bd12e3c32329abbae5cd514e1d1cc2a3cc3a45979fedb1d4e4c0a6732bdcf4b7d1bf7f7a112074bf288957edf86152c9c090a27d1d5de84a9a7825d3d6511"
+    },
+    {
+      "dir": "mods",
+      "file": "Oh-The-Biomes-Weve-Gone-NeoForge-2.6.4.jar",
+      "fileID": 9839882,
+      "projectID": 1070751,
+      "size": 20512921,
+      "hash": "e6e59b6a226a9d2b44c9806f4cca1ea2697f33b6bb8df89362c62e2239685b2a",
+      "sha512": "5cd8e67b1580fd2a29c4303434b1a8ff3b2ac74e27f18ebc6edb362b1c660b69cf081269b82046c741c42831ffdfeefcfb23ea5580dfc845fbdb609e83f935d4"
+    },
+    {
+      "dir": "mods",
+      "file": "JustEnoughResources-NeoForge-1.21.1-1.6.0.66.jar",
+      "fileID": 9452611,
+      "projectID": 240630,
+      "size": 301921,
+      "hash": "229f2f446668b8ac96c9b27fde4679261181f97a61277f910b6479cc9690f7d2",
+      "sha512": "8ca7e70aa92085937634661b5567e46dbaaba68222d932533c2ddfe8c5f24a4af83cc2f01f3dce65000aca43159d2b9082063182e6f419287c0471ec932c6a76"
+    },
+    {
+      "dir": "mods",
+      "file": "baguettelib-1.21.1-NeoForge-2.0.7.jar",
+      "fileID": 8887463,
+      "projectID": 1264423,
+      "size": 85738,
+      "hash": "a1af3ae5c2945240bff3afa779621d9d8e21fb23bb6b1433f584e746735bae24",
+      "sha512": "1597bd4c6b610a3d9c2d01bacc94a34133b25ec0e3897771155a988cb0c6908289953f8f9ab86156ce8ad9b1dcf71751f1c10fabdc400b0cac0c4ea6b5c9e274"
+    },
+    {
+      "dir": "mods",
+      "file": "jauml-neoforge-1.21.1-3.0.0.jar",
+      "fileID": 9298019,
+      "projectID": 1281310,
+      "size": 96107,
+      "hash": "a5b011dcb8843f0ca483adab288f691329c8441b16c641d1dc3bc6f25fa31942",
+      "sha512": "c00ce0110c02cf78a06a72aeb19baaf91f9eb7c21042adfbafb2aab232e4b4132f4300c8ab2e31864c0dcb2fca790a0fd66e63d5c5326ebc2cffbd6c45bd5a0f"
+    },
+    {
+      "dir": "mods",
+      "file": "YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar",
+      "fileID": 5924487,
+      "projectID": 1015115,
+      "size": 1025571,
+      "hash": "cdcf8fe0e08c75261048d43c6ed4898972d23e096dd04a2524c136f06416ab02",
+      "sha512": "77c864da36f1d2173e6460dc335996893a804954b8a5c274173fc95dfdbf437e80d9dce32f6060306a662fc35322566eecf5dfe24e2d3fab79bf7e0ff9fa4db6"
+    },
+    {
+      "dir": "mods",
+      "file": "configuration-neoforge-1.21.1-3.1.1.jar",
+      "fileID": 6779573,
+      "projectID": 444699,
+      "size": 423189,
+      "hash": "b903cc326e10af63226c7a45571bda1e0cf88b978c9920275806e852bcd92bc1",
+      "sha512": "46306da16d19fc187e077a37b57ec1fdf2821b63bbdff8d652fcb33c391d2afd79d9f7be72178adb9476170353d7450ab9ee048c7d880e8abbc3481df2eca025"
+    },
+    {
+      "dir": "mods",
+      "file": "YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar",
+      "fileID": 6276955,
+      "projectID": 1015114,
+      "size": 905839,
+      "hash": "2c3191ad447092cc7873a06e92f16bd3e2ff9dc31e93268b8893d06dd89e1fd6",
+      "sha512": "6454c955f75f66104810e967a59ae032ddf1ccc5a854346af6bfba6e44cd456e755cd8feb1e0968be4e9132ea6c5d1cb2126fe5e85d3eb18c8d3ea3c81ffdf9a"
+    },
+    {
+      "dir": "mods",
+      "file": "dragonsreprieve-1.0.0-neoforge+1.21.1.jar",
+      "fileID": 8518866,
+      "projectID": 1627253,
+      "size": 31655,
+      "hash": "ebb33291541cdfce45fbd6c3816602c1dcbf5ddeae3824a71cd96b99f8a9f146",
+      "sha512": "af7065adf2c29c9a45cb0fb8f3682fef2d9d750bea8e1afc9e569118d109c28e8da78099df1b917c6bc445c7f2090cff31f23a0780df71fa97b24398f8553c70"
+    },
+    {
+      "dir": "mods",
+      "file": "particlerain-4.0.4-1.21.1-neoforge.jar",
+      "fileID": 9707371,
+      "projectID": 421897,
+      "size": 626707,
+      "hash": "a14df1ac5a47ebad501b3f2b8e8d008317de220b6b209d56ac8f445970851421",
+      "sha512": "0e3ba8f5f83904ff8979d8d69f8e5be0eef340b6d1e326762ec9ab933c088ab63ef3b88117dc1023000ade11e9ad23d84390e3840b08519bb20638c131b08151"
+    },
+    {
+      "dir": "mods",
+      "file": "cloth-config-15.0.140-neoforge.jar",
+      "fileID": 5729127,
+      "projectID": 348521,
+      "size": 1163890,
+      "hash": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+      "sha512": "aaf9b010955b8cd294e5a92f069985b18729fd5e2cf22d351f1dff9680f15488688803ec41e77e941cbde130ceb535014ca4c868047d80ab69c2d508e216654d"
+    },
+    {
+      "dir": "mods",
+      "file": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "fileID": 8894736,
+      "projectID": 1015100,
+      "size": 413763,
+      "hash": "375e0b2f988ab4f5bde182166c0f0b102377adc8f823660c24ade08b0b3cde56",
+      "sha512": "7e3cf0b429e8a1c51dca094c2d8eabf12245bb42cbcd8b6e3e54959f931bef93201b81a08d200b417059aaa438e8eb445c3978a09568597bfb588199b7775967"
+    },
+    {
+      "dir": "mods",
+      "file": "Boss Music Mod 1.21.x v1.2.1.jar",
+      "fileID": 5865195,
+      "projectID": 501159,
+      "size": 9019104,
+      "hash": "61703212e0d6460dc220204ff97a30b8b0250a2ae81a662719eba252fe3717b5",
+      "sha512": "2db7e963f9057878481887be8e64a551214bd1651bc03041c71231660037dd7cfc4acdbd963776a612a94f5f040cb1fb569f034c4fb26d4c8847470f74e39f4e"
+    },
+    {
+      "dir": "mods",
+      "file": "sodiumdynamiclights-neoforge-1.0.10-1.21.1.jar",
+      "fileID": 6044477,
+      "projectID": 551736,
+      "size": 299353,
+      "hash": "d78002d50865db928fbf2c17c716ffcbbd6d33bff88aa1f0f3a04152a2665e25",
+      "sha512": "ec19a81cf2dfde255990a457d8f6d7375df53cb94190dce71c4bfe5d5263f4862027ce4aa0af20cb11d56c7c031d5e149b3bdf95bec6343e5bd4552450b14c0a"
+    },
+    {
+      "dir": "mods",
+      "file": "suppsquared-neoforge-1.21-1.2.18.jar",
+      "fileID": 8268988,
+      "projectID": 838411,
+      "size": 752062,
+      "hash": "8fb1cea0a6d7c947b3d2b35713b9963f41b9b3adfbe4d51d80a4b4833df76b42",
+      "sha512": "22d1f1a007a2a1f58cd30af476cd7cad1a96c43b671e4c7123e413b82233e37452a6fb17e77c0a7568f4d4cdd92b3ad058ecb563e826ab75d667f1e67013597e"
+    },
+    {
+      "dir": "mods",
+      "file": "common-networking-neoforge-1.0.21-1.21.1.jar",
+      "fileID": 7087488,
+      "projectID": 806044,
+      "size": 26016,
+      "hash": "df39b3747e7571a6b4782fb8c618bb1fc5544662aba515ae4f67b56361448ec8",
+      "sha512": "004258da01f6036f9bfe24645b76bba76c4b4a874a9e4303edd4236bd607065b5d51c413b54f3c12a44278b607d4b76738c9eea71c2c5490532dbc98a24fa244"
+    },
+    {
+      "dir": "mods",
+      "file": "anvianslib-neoforge-1.21-1.4.2.jar",
+      "fileID": 7342615,
+      "projectID": 1168509,
+      "size": 29731,
+      "hash": "7bc8e8204699c08870ae022e7a7356ee872adf4e0a56d29d5be82ea3f22922b7",
+      "sha512": "03dc3b8166f7e9a6d78c8ce2c0993f0b6baa543a5752d1bab754ee816b3c513bad7c0d53f63d9a467be14b94d399f8aadb9a51af06ef1c05692f46c25dff7706"
+    },
+    {
+      "dir": "mods",
+      "file": "YungsBetterCaves-1.21.1-NeoForge-3.1.6.jar",
+      "fileID": 8806071,
+      "projectID": 340583,
+      "size": 400316,
+      "hash": "299cde08b3a87818b7d25ea00c63ff8e6deb2f21b179d6f63ad86b9ba004a5a3",
+      "sha512": "a5fa3881a32a96c25c8012aac347221363792d68491ae1f6e26d345264f7acff7c7562d6c96e0ee2f00c63ad50351742763a740f0965cc9ca0b97808f8847bba"
+    },
+    {
+      "dir": "mods",
+      "file": "Prism-1.21.1-neoforge-1.0.11.jar",
+      "fileID": 6372979,
+      "projectID": 638111,
+      "size": 62031,
+      "hash": "b6a1e585416c48d7d9fa53fc12c67122ad1f3a6965202b51d4e2c643ffca61c2",
+      "sha512": "b3539b5dba6414b5f6db126dd703a0923984c1fa11a53e50090eb1b03ec3ef3a09fc048ae2d03b8241e4d182ec4e942cc905d0f3e7366608fd8a0bb2509f55f4"
+    },
+    {
+      "dir": "mods",
+      "file": "lootintegrations-1.21.1-4.9.jar",
+      "fileID": 9600289,
+      "projectID": 580689,
+      "size": 38186,
+      "hash": "1414d44d0406c0b68861f76a7e4b36809bd1ee46643ca7d3e98b28170da01d89",
+      "sha512": "bf7ac0df4ca830ce71f5a6e46ad6b51bc60ffc6f606bac1886835b9b5fad341d99e780475a056f65bc77a58f8c3c567ed05e7a5c77edd0078b937e8a9a92cc3c"
+    },
+    {
+      "dir": "mods",
+      "file": "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+      "fileID": 6606621,
+      "projectID": 1015118,
+      "size": 609639,
+      "hash": "5450a64a7036237f449496837e08f3e5b3aa1d7974a10df43944172def75d8ff",
+      "sha512": "18b461298d3df1215fa3b4d2c0cb2ef1c7ed76701d8a0bb140277b21923e31abd939f0fd9b400c5bd676d739f1cda31c43b4dc753f9187251542223f3424d336"
+    },
+    {
+      "dir": "mods",
+      "file": "Iceberg-1.21.1-neoforge-1.3.2.jar",
+      "fileID": 6423863,
+      "projectID": 520110,
+      "size": 213853,
+      "hash": "0d620c975619b04110b94a73d5b42d252563ff59c1eae9d21ab2ee7e38460a3c",
+      "sha512": "19d33195cfee0a640f40fb64d82346df7ac970ddb43ed68ba2dacb4793b18d577fd57dd43a4c2e94f731487c024b8d7ebcc52721764ec9d8a87bd68fc7df5c96"
+    },
+    {
+      "dir": "mods",
+      "file": "naturalist-2.0.7-neoforge-1.21.1.jar",
+      "fileID": 9280587,
+      "projectID": 627986,
+      "size": 11347884,
+      "hash": "2740593710eba0a917f862e535f3e2ef06c39ccdd6441986da02f9dd4394f03a",
+      "sha512": "5d56ec2d1e5f994c9b63cf7578e9ed1be2cd4f58a055503e32bdd90c80d9802af04d3f6e1eec08394180e196ce32b2c2e71df8ba19d918e77df1694c9007e7e1"
+    },
+    {
+      "dir": "mods",
+      "file": "legendarysurvivaloverhaul-1.21.1-2.4.7.2.jar",
+      "fileID": 8597620,
+      "projectID": 840254,
+      "size": 3916894,
+      "hash": "6fca055e218e7d3a482007afe62fae1138463b898357c5d552fc373c77ad9260",
+      "sha512": "953a728870daa1c1d33fb9db36d2386e98122bc9242161ef9bfbd724e01669c236c9f7b4eea99222cdcc070d14973e44fbf940b28b1497231a2fed18ecd1f3a8"
+    },
+    {
+      "dir": "mods",
+      "file": "FarmersDelight-1.21.1-1.3.4.jar",
+      "fileID": 8765184,
+      "projectID": 398521,
+      "size": 3160490,
+      "hash": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
+      "sha512": "1f6f8796469f747cff36f477b4f589a3d69613882399f9ee7f86db36c7bca9aa4828731f43db15dc6c7f5a4c1bbe3d4092a232e8cef010b09cec0581848fda90"
+    },
+    {
+      "dir": "mods",
+      "file": "corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar",
+      "fileID": 9541624,
+      "projectID": 1138130,
+      "size": 24162,
+      "hash": "0236bda4df5f57e708431278b355034f8f318492909809bd20945c393f5fc918",
+      "sha512": "4f6d25bc63d3881ef77ee2adc0d5e776c85707be301b41e7a41c324389e4c9f2ccde144f5904617d2bb072016d63cc2633e0781a1b0607d6f2a6062fb7e3e848"
+    },
+    {
+      "dir": "mods",
+      "file": "kotlinforforge-5.13.0-all.jar",
+      "fileID": 9641139,
+      "projectID": 351264,
+      "size": 7364729,
+      "hash": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de",
+      "sha512": "64a26f73e3299ad09b350d3421e3f97a5ccd158d1936fb50fc57f3c88bf6fd33814568bf43a0886f79ada4be65d65d232d9e20a901833150ec5b89a01c46d459"
+    },
+    {
+      "dir": "mods",
+      "file": "locusazzurro_icaruswings-1.21-0.7.0.jar",
+      "fileID": 6110662,
+      "projectID": 575424,
+      "size": 2615300,
+      "hash": "35bb425afb743774b06b7fd0dcec0de681475119ea5bae91c2c3dc9409e64915",
+      "sha512": "00a5e058a19df7490c9437c7352d3d7bd0117fbc9c8b6e0841404b2ab1293d1ac9257f2eff1b8d8d729fa148341e8fbbcfd9d17eb26af0cebb6809d8786787d8"
+    },
+    {
+      "dir": "mods",
+      "file": "moonlight-1.21.1-3.9.0-neoforge.jar",
+      "fileID": 9933423,
+      "projectID": 499980,
+      "size": 2351221,
+      "hash": "6413c746e6e8bf0778a2c70e6aafd25f146ef16ce6b57d8d1074c66913f46f92",
+      "sha512": "a1909c9eb811549c702cd891453417b32b64a2129a733d27455f94c2492a203275a93a778fdb2dde68e376dcf492d416ad1fc6afd67957617c6a793a0f412dfa"
+    },
+    {
+      "dir": "mods",
+      "file": "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+      "fileID": 9527937,
+      "projectID": 1689768,
+      "size": 347249,
+      "hash": "c42510938584eda0aae134003e367d745fd32ceac1836221cecac4cbc7bfa3a1",
+      "sha512": "e3576344d96b4734d35c7ceb969020ef728a666b771fb6da0465d08d940daff3c48352f6f3ca989edbe7fff57737d2fea4621f6422e858f95efe9fa70b46dfb2"
+    },
+    {
+      "dir": "mods",
+      "file": "Searchables-neoforge-1.21.1-1.0.2.jar",
+      "fileID": 5831692,
+      "projectID": 858542,
+      "size": 77326,
+      "hash": "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68",
+      "sha512": "d0824bac1900142ac9a53e68f7ec3b4c0d33d9366bbd3f1d0d93eed860e5eb6b5e6f5a215a69bfffa70bcb48573ff49b5a12bbaa96096ceac6636000d506027a"
+    },
+    {
+      "dir": "mods",
+      "file": "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
+      "fileID": 9758733,
+      "projectID": 422301,
+      "size": 1272053,
+      "hash": "e2338365cefabf06de418f52c4af9d25a9b4ac1031001da3dd4dc7f32d324cb4",
+      "sha512": "f2e6c20fc2e55471c69436e6d775015b16243ee3f82058ad808c2cfa44fae964310e04a66955497274555acabf5a27956d7106948c9790ace2ba132a3f8f6c9d"
+    },
+    {
+      "dir": "mods",
+      "file": "YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar",
+      "fileID": 5812532,
+      "projectID": 1015144,
+      "size": 174789,
+      "hash": "888b1e6d1ada21982a75abfb4afb040c9bc2cc68777ec5fcd1199b978e3d4f8d",
+      "sha512": "9baa8a1f36a2a36efc3df58ab9347fd9f326b551ad78e3f600ed9d68862c619752ac0770804807efb15a46fcb4d9f6e2baf6a11f622d3ebb6c865662f6c7bcfd"
+    },
+    {
+      "dir": "mods",
+      "file": "farmers_sandwiches-0.1.2-neoforge-1.21.1.jar",
+      "fileID": 8209287,
+      "projectID": 1527587,
+      "size": 242139,
+      "hash": "900a765dc6e92ea5987b7589325c2a9241d1a5f1c8da92a4e585bc2920c5f959",
+      "sha512": "4f455eb620465b54425aaf0fc3c6b9d082bbc8d23a30ef1d0400d9e78fff8fbe095c5e755da0f00c6df4c3fc536e5ce17376ace9c018e8ef447b5aabc34e999d"
+    },
+    {
+      "dir": "mods",
+      "file": "artifactscrafting-1.1.0-RPG.jar",
+      "fileID": 7796582,
+      "projectID": 1244616,
+      "size": 143037,
+      "hash": "f466815342c4a59b4d7df04d437cd432cfa092ee4a74481041c0ac626b083f50",
+      "sha512": "bd8e90856103ea747bac3785ed69cd505b25cd7812ff4a01fc9478c7a7dfc4b82f9722a781919b9419da4a594104a238de870b5643cf7e1e797f28ce3791eab4"
+    },
+    {
+      "dir": "mods",
+      "file": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "fileID": 9939003,
+      "projectID": 388172,
+      "size": 639024,
+      "hash": "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee",
+      "sha512": "71c0a40068fcaeae30d22aae098de107a50d3584aac38f38e0479bd299e7bc1529c8bbdcf1176a7b92ed95fb841e636f07afeb41ab205a5e9ee857231409cf33"
+    },
+    {
+      "dir": "mods",
+      "file": "ToastControl-1.21.1-9.0.1.jar",
+      "fileID": 6751464,
+      "projectID": 271740,
+      "size": 21079,
+      "hash": "f80bc1be4375faaac73971e6d51cc1500935f7144fa33108ee4f2fdbd8f70f66",
+      "sha512": "c4f3a8c755a493e5c2de89c7175bc687141e8689a0faf6ecac8f397dec416f68fe64a33a07088f128f521fca803954575f928f059ec0199419f1a807e54f53af"
+    },
+    {
+      "dir": "mods",
+      "file": "JustEnoughAdvancements-21.1.1.jar",
+      "fileID": 7216851,
+      "projectID": 444941,
+      "size": 37657,
+      "hash": "766843322659f8d4c1dbee9a5f2b6ff6bc9e565ab8927acea529091be48d3184",
+      "sha512": "152f77e0ff101e902733656ca02133cff58b0ef7b564f5f684ae9190395bd0aa1a682b44258898c7360fdb314021ff6fa2f2c4cbaec03aede533eefdb6f6f406"
+    },
+    {
+      "dir": "mods",
+      "file": "YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
+      "fileID": 5812193,
+      "projectID": 1015096,
+      "size": 493967,
+      "hash": "5625930dfb3240820d6e4ecf55fff0c39f70ce782fad117a4d418251184c7be0",
+      "sha512": "8b01b386f53feeaa55f0c62697578b82e00501e45e428b2a68df6bda34efb6a4b3b4e3582abf13fe767ebcb61aef9368186f53c03999958bef38f31c41a7f8b2"
+    },
+    {
+      "dir": "mods",
+      "file": "cristellib-neoforge-1.21.1-3.1.7.jar",
+      "fileID": 8241767,
+      "projectID": 856996,
+      "size": 583525,
+      "hash": "11e05dbc97bd3fe1790bd6361747240e314c1dbf40b590ea20cc691dc8396c38",
+      "sha512": "6d21ceb6cd91e63a248251ded3812208ed5ea4f36abb11e8c6e16aa119a95b0e714f59ec7689ae1b1248c9831e5e3e63aa681aa7dfa9b220d93741118466cbd6"
+    },
+    {
+      "dir": "mods",
+      "file": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "fileID": 8756580,
+      "projectID": 394468,
+      "size": 1292934,
+      "hash": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d",
+      "sha512": "4f537696af95411e9daf15795fb5fcbc49913d488a96fa912fa8f1d7db408710995e8a1461190f3cd0f8217bf9e35e9539176592428ed587ca2d7aa84450a390"
+    },
+    {
+      "dir": "mods",
+      "file": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+      "fileID": 6054947,
+      "projectID": 940057,
+      "size": 120364,
+      "hash": "edb34c388fe17ea88d0a7fd11174bbf8ae8f28a4c8ce886f1bf9a5cf0ebc36b8",
+      "sha512": "d51720b21b4cdaeaf962416575f27209219941b8a0067b0bccab478227f32ad9d91a2b94469925bb7b810ffb446d15b02a5381a5425b3f54739f2f174034870e"
+    },
+    {
+      "dir": "mods",
+      "file": "better_trades_vanilla-1.0.8-neoforge-1.21.1.jar",
+      "fileID": 9367649,
+      "projectID": 1544342,
+      "size": 9752,
+      "hash": "1f0aacdd0f62a8cf03f8d0103d44d28e3e5a870387b2fa8bee838469b5373aad",
+      "sha512": "9b3d60c534372765c46aa2ba66a45ae00649123ded25816ea1304bd7160c8be2537a1d9905c1cf67aad042284b10dea7c6c475d7730c87501c98b98453f20e51"
+    },
+    {
+      "dir": "mods",
+      "file": "SereneSeasons-neoforge-1.21.1-10.1.0.3.jar",
+      "fileID": 6182596,
+      "projectID": 291874,
+      "size": 159205,
+      "hash": "86d89fce593f868cb6b542943c0f82850ca56970fe0327e401966d8d0420861d",
+      "sha512": "9df9c5bebe0a97ac026676ac49c27e5f5412ffdf1ff9370fc9194e014e8fab8d029fb8cda214932a71a1154e6bf1f211e657ff4b353018b974a85f72fb4a005c"
+    },
+    {
+      "dir": "mods",
+      "file": "bwncr-neoforge-1.21.1-3.20.4.jar",
+      "fileID": 8135209,
+      "projectID": 261251,
+      "size": 28573,
+      "hash": "5ad29f3287e9c6f5b20638f051597918657886a0cdbc5123cf20505210584ac4",
+      "sha512": "642c550c61f0fc374b576bd5b26a6e9ee69c0b8e47a1368d99bffcbd47420689c763b60aef64ace8fa2e0ecd8e909b26771a779add2fcde0dd86c9c4c99ffee8"
+    },
+    {
+      "dir": "mods",
+      "file": "acedium-0.4.1+mc1.21.1.jar",
+      "fileID": 8290178,
+      "projectID": 1577618,
+      "size": 162923,
+      "hash": "9bb88827339678a81f22c773611d09a98cff075347897e4c7808c4ff033c0224",
+      "sha512": "3344e65d3bb9389dbe2f42d79775a2b828a90f929fd8d549507a105c1727263175bf53c747ba4b640c20c1e3f33944c454f16a5e0ca681eec6da2a177cd8e4c9"
+    },
+    {
+      "dir": "mods",
+      "file": "melody_neoforge_1.0.10_MC_1.21.jar",
+      "fileID": 5453382,
+      "projectID": 938643,
+      "size": 36096,
+      "hash": "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871",
+      "sha512": "3bd96b851a65fa95d92d051851e6a7a415927f718fcb05f0dfb5983eb3ca54edfb842ea85f1497e1b3510b5884181b8f9c6080d2b15642ceadac695011c00ec1"
+    },
+    {
+      "dir": "mods",
+      "file": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+      "fileID": 7389814,
+      "projectID": 658587,
+      "size": 203149,
+      "hash": "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92",
+      "sha512": "fc00450fb6c95ec1779021bdc726122dacb5915c6baddaacc981cd221b01b8db35f2a0dfde5d6fa6766d877266dc82f58854f571ea53cc5c4d468b80e1548a5f"
+    },
+    {
+      "dir": "mods",
+      "file": "artifacts-neoforge-13.2.5.jar",
+      "fileID": 8791899,
+      "projectID": 312353,
+      "size": 1086922,
+      "hash": "e36a929420a0a616abdb28f5bbbdb866a426aa3bb78d1b39bc1183927c101ce6",
+      "sha512": "9079bc8a22c237881b22b38027bbab2a8a2e685a1f49c1e1e0e5796f3e0a5509a130d73753c7b2980f12e4f00845f8e8c967ee969f1eadcd52139c2780afe09d"
+    },
+    {
+      "dir": "mods",
+      "file": "better_mob_combat_reimagined-1.1.22.jar",
+      "fileID": 9623121,
+      "projectID": 1606434,
+      "size": 191316,
+      "hash": "51715388f906a84e1334900ad32feb4dea18aeb857c08537264bcd715fd83ff0",
+      "sha512": "d4a3c9ac69a5b69ea86da2f39465927daa05917c8c35ae60f4459527bd9fb2481d0ba70e3dbc2d349d8031b0d42a8e2520a9ae0148ba37f4037a05735f5accc2"
+    },
+    {
+      "dir": "mods",
+      "file": "CinematicZoom-NeoForge-1.21.1-1.3.8.jar",
+      "fileID": 9154293,
+      "projectID": 1291754,
+      "size": 72244,
+      "hash": "70ae565fe5a46418a52ec330a93ef5d94d213b7bb801fdeeb135d3a3b378cc51",
+      "sha512": "1df9649f0855a376735c228e24b3c36c0fe2178834490c81aad7a47f63c6ece88853cac9acdcd27e447249bbd481d282b199e4153bc4f0c1686ced63845982ea"
+    },
+    {
+      "dir": "mods",
+      "file": "justenoughbreeding-neoforge-1.21.1-3.3.1.jar",
+      "fileID": 9037421,
+      "projectID": 899386,
+      "size": 626813,
+      "hash": "6541ebcbaeb6cd6638ce01e509c38122e744e1d849bfdbd94e4097b54cd555d3",
+      "sha512": "712f023a983e37fab2f0affa677a38c5f7c1c8e2fa75757a73592cbccc1e2240ff0853102487cb3765e3097be1544394113aba22c0ffaad1b92c2963ea126bbd"
+    },
+    {
+      "dir": "mods",
+      "file": "corpse-neoforge-1.21.1-1.1.22.jar",
+      "fileID": 9289316,
+      "projectID": 316582,
+      "size": 256780,
+      "hash": "3733d86452b9ac572e924c2946e15e6b7052cc8fc990911f1c79b36ac3651b9f",
+      "sha512": "22261271a46bdbbf8b27bf34304abe69561612d5c3b56947170910948426566b812b3f72153880b64a223fff5858b5ae1e8290d46deb9271ecf6dc88b0ba3f9b"
+    },
+    {
+      "dir": "mods",
+      "file": "jeed-1.21-2.3.6-neoforge.jar",
+      "fileID": 9587512,
+      "projectID": 532286,
+      "size": 166848,
+      "hash": "5b31eaada6fd284455243897f9e6a679a760986b53c34afe1d8b48d3a53a3293",
+      "sha512": "1383d19086877abc5a7dc1d309f0f2d0a6ada8cfdaf4f8b64a5079c8a95fe690cf731ee04ff2c278a58b3b2ff844d04ee647849fc3fe14eb4444cd9d0c84358a"
+    },
+    {
+      "dir": "mods",
+      "file": "[1.21.1] neoforge-JECT-2.4.0.jar",
+      "fileID": 8466294,
+      "projectID": 1456415,
+      "size": 402705,
+      "hash": "166eefdc52771fc747abbf73614ba5edc9a3b20f696dae8451b78d51e603a796",
+      "sha512": "b7609bb336cfa01749abe12061337239bd4ed555e674da9d5fe519fe1c88dab2eb10a4e24791e4d958d786d2e4c15972c9273187e87e5d8de101be200c97e93d"
+    },
+    {
+      "dir": "mods",
+      "file": "Icarus-NeoForge-4.8.1.jar",
+      "fileID": 9484487,
+      "projectID": 428151,
+      "size": 470620,
+      "hash": "08bc42bd64fd4f6c47d348752b2d7dbf394f26583afe3a05de68ba1b93948103",
+      "sha512": "602266743abf0b6141fb03f8c91387bf08df6ea74c0d78cdced33b2bce0c7b166db332061aa3ded15a61d0b565102f5ffbb3ce58c170c1e0a772c4976fa1a155"
+    },
+    {
+      "dir": "mods",
+      "file": "YungsCaveBiomes-1.21.1-NeoForge-3.1.1.jar",
+      "fileID": 6913179,
+      "projectID": 1111586,
+      "size": 13006621,
+      "hash": "7585587e5cb7859e26189c6ec0a5b829c5c228f095e4e843fa3add61f817dd20",
+      "sha512": "9e88b5109e06c791f27c23df16ebd2c535b5b27cf9b748ee6a439dccf3e560d32110b81ace5ea7dcca2992394b439223c20e4f2688e80e263efa103e2b154024"
+    },
+    {
+      "dir": "mods",
+      "file": "particular-1.21.1-NeoForge-1.6.1.jar",
+      "fileID": 9595392,
+      "projectID": 1219053,
+      "size": 398461,
+      "hash": "5d1f110310f05a46ba206e251dbf12fecffad42b44712cb6ddef5465a88e4669",
+      "sha512": "3ff9ccfb5f48ab0469ac7eae0b4bec1b07bec4e8c3134f5e1357bccff10b704fd17be13d05096d461e980ff388d144a3efa3b04e9f9aeb648d60690776e30717"
+    },
+    {
+      "dir": "mods",
+      "file": "relics-1.21.1-0.10.7.8.jar",
+      "fileID": 7586568,
+      "projectID": 445274,
+      "size": 2753166,
+      "hash": "024f63a0706a94fbb4dff5fb6534500817f72751a0e16577fe117e510b056e5c",
+      "sha512": "eee8bc6a1c676f6c513d59732f12bb6415cc7c7fb639ad8f9d7dc9958e4b6726226106715119d8c083c49628db1cf7e3a433716425016d6d025d1730885fbce1"
+    },
+    {
+      "dir": "mods",
+      "file": "FarmersStructures-1.0.6-1.21.1_neoforge.jar",
+      "fileID": 8130121,
+      "projectID": 1088877,
+      "size": 558909,
+      "hash": "6f6203b2bc94c99bb8e43b690e6801a679b53b8a2143bda17be56d51aa60cbce",
+      "sha512": "4784545886bcde8c46934136cf8c626e8621a6b8cdeb54e23865c2b7c7fb11010845f31c12ef0a40e365d96e47c14ac38bd324d18399ef223be32cb07fc1b71d"
+    },
+    {
+      "dir": "mods",
+      "file": "bettercombat-neoforge-2.4.0+1.21.1.jar",
+      "fileID": 8430183,
+      "projectID": 639842,
+      "size": 1045389,
+      "hash": "0446e9faa98b764ba010ac31e337d14ac96bbb2fbfeff9b599e1efd510dfde5a",
+      "sha512": "db24730a42ae7e2dd546ee031d2f5e0dd6f9896418417a529fa21a44121761ebb29c8b8299db8f20500f7497f7b60a7d793b66c93abf37a8ea0aa3edafd80eb6"
+    },
+    {
+      "dir": "mods",
+      "file": "jei-1.21.1-neoforge-19.64.0.455.jar",
+      "fileID": 9205121,
+      "projectID": 238222,
+      "size": 2375741,
+      "hash": "f7a9de3d7ee07eed8d293a1a1a0f6afaac556eb43c103523457bd07ebb551e7b",
+      "sha512": "fdd02e57ce4dcf20b69860a5ace1b97d9a771486241179cf9edfe71e30c69bb4003b046d0cce8d8c4913b9689f1d8b04cf0542b0b04a6cf0b3b0465f3bb11702"
+    },
+    {
+      "dir": "mods",
+      "file": "NeoForge-1.21.1-ColorfulSeasons-1.1.0.jar",
+      "fileID": 8107791,
+      "projectID": 1543537,
+      "size": 55213,
+      "hash": "9f26fb09a3eda2dc2a5799f8d2c5cb05abab183caa3ae20fa9c15555da504908",
+      "sha512": "23ace0a51aedb759b3cb45b5d259ef917e47760fe50f265907a5dfbd6924eea32e3ae20f4d95396e2346296b5ddeba67a9eef3a513681251589e8dec632063b2"
+    },
+    {
+      "dir": "mods",
+      "file": "dragonloot-1.1.16-1.21.1-neoforge.jar",
+      "fileID": 9084497,
+      "projectID": 1421597,
+      "size": 197935,
+      "hash": "9e4526436328c36325307afac3b39a5ae6c925a34747ce7cf7cba929927241cf",
+      "sha512": "1ae4b15679102e72704f0f55661634c9424103523e58bfa4062f19e25d2858f7adff82ddaf6e2f6915358bbbf3cad52bbdaca15d8214b141ed2c9d70a840f75e"
+    },
+    {
+      "dir": "mods",
+      "file": "Paxi-1.21.1-NeoForge-5.1.3.jar",
+      "fileID": 6485740,
+      "projectID": 1015157,
+      "size": 102980,
+      "hash": "4b60f8eb3b8b8880eff7c3ac825cde84394848eac3915ed61ade607cdd331ce7",
+      "sha512": "ed6a33eb9a4ac6ce4dd0cd03a45aba6068536121ab89cd4040d8c53964d59a7a8ceaee2f3bae13a3df3813eaf8d4fc4f82883e28ac4577b53aa26b750a181699"
+    },
+    {
+      "dir": "mods",
+      "file": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+      "fileID": 9324102,
+      "projectID": 447673,
+      "size": 483373,
+      "hash": "37c33efdee16fc515392fd422b6ec8769cbc1079f6a2eb6cff2072411d511faf",
+      "sha512": "1f213565e110e39a3e70ce5327f31448b301d2365f7ea281e06535169fd088f7d635370db7417adc927b1278eaefd75c77def7519395408ed0f86f6be240c076"
+    },
+    {
+      "dir": "mods",
+      "file": "IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar",
+      "fileID": 6492670,
+      "projectID": 891324,
+      "size": 2361701,
+      "hash": "5adfdd0df0c5dbe81e4458da50442b58863f9db9f22abc182f81e487eef0e6db",
+      "sha512": "5ad618c60d78ab9196ef386c63d5855f3eab2f90006156b786d5b4f4ea7e6bcc1fd9f61dfa45b7b2df44dd900fe9747c9ac1ccac6fdb11814e2f4a7e53d93107"
+    },
+    {
+      "dir": "mods",
+      "file": "AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar",
+      "fileID": 9254776,
+      "projectID": 254284,
+      "size": 84815086,
+      "hash": "72f57a9ba621f18994a17c5882f2d7fa34d27fa3614c1073d49bd3deda61b8d8",
+      "sha512": "1e615137f1e4d4e2cd0f366560922304f6d96ce7a73e9e55bae2572a1f03916efccc633b249026826471162d498a2eecba10b712f20ecfd540cb818915d8e227"
+    },
+    {
+      "dir": "mods",
+      "file": "YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
+      "fileID": 6272264,
+      "projectID": 1015105,
+      "size": 461244,
+      "hash": "a9cab2fc01538368862365691f7d215309801aed0b390351681b6b60a1db7b58",
+      "sha512": "385d67e07f2c67af5ea387d92d92949d8f671e8f99204457b6396dbe987ac3b14c2bff765df5fcbaa68016604f82a1fc6ec5a69c012ca22ad088d1a7c9bc135d"
+    },
+    {
+      "dir": "mods",
+      "file": "modelfix-1.21-1.10.jar",
+      "fileID": 5591286,
+      "projectID": 676136,
+      "size": 47035,
+      "hash": "ee774b72135450ef9db1c7a75837304f30d05c3541e3a348c4f5769ab0f04912",
+      "sha512": "647cab9a1bed84e10cfe77732a66bdfe116a6371dcceadcf896083654f7ab39542df4152674b5a3a653e3b36f517f5c1bff4c25db37dd789df9eeb1e1d799c07"
+    },
+    {
+      "dir": "mods",
+      "file": "PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
+      "fileID": 7252696,
+      "projectID": 1390302,
+      "size": 7096988,
+      "hash": "ded9ea8677f407cbf280b0ee33866ae70859a7c476ef0f60fd35a9be2ee9b91a",
+      "sha512": "a3726621e16dc4724ac62e60c329490025df54c5f545ae26fb867b5ac5daa19cba7620d06fcbb451528b1d9368481f8e410545cd4730f73b7a2f6f21b1b589bf"
+    },
+    {
+      "dir": "mods",
+      "file": "TreeChop-1.21.1-neoforge-0.19.3.jar",
+      "fileID": 6254465,
+      "projectID": 421377,
+      "size": 517750,
+      "hash": "2a5ec9cca187b4a031e9dd7e5eec8d0872f7d2bc355d88bda633021fa7eb71b0",
+      "sha512": "f7e2dba5b40d544383048e9cb846977b01eca7f653d6513cf9d2b26abd10ab5d73eefe3956a0759cb342c7ac8af41e61fc338873ca47a8e4899e4407cb44b17d"
+    },
+    {
+      "dir": "mods",
+      "file": "curios-neoforge-9.6.1-1.21.1.jar",
+      "fileID": 9806453,
+      "projectID": 309927,
+      "size": 411934,
+      "hash": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
+      "sha512": "da2b98fac6c9c01cddbc37e35392f9ba4ef430b580549297bfbff2f04632d31b63da66f5db281e28bc7828f7a0f31672c0a71008ac8f2f530fe43e78ae0c4bc0"
+    },
+    {
+      "dir": "mods",
+      "file": "LegendaryTooltips-1.21.1-neoforge-1.5.5.jar",
+      "fileID": 6400660,
+      "projectID": 532127,
+      "size": 81808,
+      "hash": "8ba2bc2cb894e48d8e7520d41c72ef7f429659c3ee58b029f4899c760b958493",
+      "sha512": "3c0de6b6597a57b0fc3a134dde03ea3aeed0a7d64db63def8eda182c8bb7717293d2e4753887dcecaa27e17051c308269039eec6e74186d5eede68f98e74feeb"
+    },
+    {
+      "dir": "mods",
+      "file": "fancymenu_neoforge_3.11.0_MC_1.21.1.jar",
+      "fileID": 9764735,
+      "projectID": 367706,
+      "size": 37849270,
+      "hash": "f17e251ad5eeeb67daf7e0da9b4ceaaf350b768d9b54f342baa8087e7ccddbd4",
+      "sha512": "341ee3948eb1428a0245796a1f565a5877f4528a7617328d4e964ecc01d06983cd3d38cebc699ca89bef3f71fddb3a37ebb205d67a23712496006065efc64e71"
+    },
+    {
+      "dir": "mods",
+      "file": "sophisticatedcore-1.21.1-1.5.44.2506.jar",
+      "fileID": 9893448,
+      "projectID": 618298,
+      "size": 1857408,
+      "hash": "4c4627c6898424c55c2ee3d0e989aa0ec9a6ea40ad51741fd7ce6713ae580049",
+      "sha512": "626cad537ab725dbe930a44f0acb723607e8f871df49a1d9769fe63f3cd790a9a35a2d7dc7f04c78bd5fa9e54ca6ceb19dad485f7e8d8dc1c1efa04b6f9b64ee"
+    },
+    {
+      "dir": "mods",
+      "file": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "fileID": 5637846,
+      "projectID": 60089,
+      "size": 73938,
+      "hash": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
+      "sha512": "f95c0cc881211ee0442434976775e07aae40b4a2ba4e3a85455bc57ca9d3c991e239cd98374a8abd442dc9c378dcd9001e2caa1bf69991d424b5652dd7f3483b"
+    }
+  ]
+}

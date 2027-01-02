@@ -1,0 +1,1049 @@
+{
+  "archive": "451de1ae84358a8d49cd70be146de721d2f69e8b623e842e09c900f5b442aacc",
+  "files": [
+    {
+      "projectID": 663658,
+      "fileID": 5326142,
+      "dir": "mods",
+      "file": "do_a_barrel_roll-forge-3.5.6+1.20.1.jar",
+      "size": 625488,
+      "hash": "71ffc54d3f1fbe9497cf7b398c79a2724c60f7b06809941e9ded0888587347af",
+      "sha512": "f07294a0e43826c400d10fe52b6d3a5f58ba9c51eecd464f30957faae875d397a8fbfdd8b6e58989fc7ebfbb59f84b283eb7a83bebc906777d1a2b65336deec4"
+    },
+    {
+      "projectID": 535367,
+      "fileID": 4828268,
+      "dir": "mods",
+      "file": "dark-waters-connector-1.20.1-0.0.22.jar",
+      "size": 4578396,
+      "hash": "7f952b094fe7543071ce5813de489d7f96978de72044bca19500a7e3a309d897",
+      "sha512": "0465a81ff09ac16e60880dccf9162eb1b4e9752f40d7f4f39394e737c31ebd36823b6850b1ed90c8d41f340831a3c37b2b41cbd87136b67963f94a0d91910d63"
+    },
+    {
+      "projectID": 924854,
+      "fileID": 5848216,
+      "dir": "mods",
+      "file": "alexscaves-2.0.2.jar",
+      "size": 74871657,
+      "hash": "131e205ce3eed384d701b336d8a0d4a671108ed56b6eff6014f0e407db2997f0",
+      "sha512": "d23092cf507f4cf66ead45d7b393393ea83a9002056962ee6c341e91323ae39e10f2aefbbbc9f5e54409eb3ee522ad0c2dd5661077b09f1e37d034cfdd4333a0"
+    },
+    {
+      "projectID": 916895,
+      "fileID": 6058824,
+      "dir": "mods",
+      "file": "realmrpg_skeletons-1.1.0-forge-1.20.1.jar",
+      "size": 652022,
+      "hash": "5206c8117f3869f6ea894c034f4a18d4def40ef8b0da106eb662ebd4e8ebbf36",
+      "sha512": "e2b8a972460366f95df207f0534888426a28dd49ef237f34cc103ebe265e31882d86f6d88e8553527a512dfc91cafdd05ba27ed2e32dc13ae48f10bc535017c2"
+    },
+    {
+      "projectID": 331936,
+      "fileID": 6702068,
+      "dir": "mods",
+      "file": "citadel-2.6.2-1.20.1.jar",
+      "size": 3185379,
+      "hash": "bba058ed903670e81cb98996725dbe328ba147fb72cc10cfc9e39aee59cf0824",
+      "sha512": "67f0d800157a807447ebf92e822bef8e3e441e471eba03592cd0c06541ae44130fef6c842764a4fb732b97dc4a5ff92210c39dd242b87106712d20ac976c5ba7"
+    },
+    {
+      "projectID": 238222,
+      "fileID": 6600311,
+      "dir": "mods",
+      "file": "jei-1.20.1-forge-15.20.0.112.jar",
+      "size": 1385600,
+      "hash": "2d3a86f503dbde51afa5142951525c37e227016ce8d9e7dfd10bbdd9233f0204",
+      "sha512": "12e3d1ff7cc7db7bb8fef6fe1fbc5136ccd80b5094f47d6cd08119368aec72a967d372caa8d786a4f6782c8ee70a109628f0942bb62736352cf4121d21e1b36b"
+    },
+    {
+      "projectID": 417645,
+      "fileID": 4587024,
+      "dir": "mods",
+      "file": "JustEnoughProfessions-forge-1.20.1-3.0.1.jar",
+      "size": 24607,
+      "hash": "13e2012375d16663192cf67f5e4139335e5dcbeaf2adf7e8a4816b013802f96a",
+      "sha512": "579510a20aae60c20b1577482a8b07bc626711d1227aec0f79eff2f761cd30974fe92232cef2692428db97063953233e9847babdafdd36c6b4cf3bb45e1c4a33"
+    },
+    {
+      "projectID": 401955,
+      "fileID": 6688854,
+      "dir": "mods",
+      "file": "ars_nouveau-1.20.1-4.12.7-all.jar",
+      "size": 12430237,
+      "hash": "1f1debc282a0c379c1141f2840ea294eede6f6b544c589663f40bbe17b59a1af",
+      "sha512": "f3e3abf260fb3ef4c5b6b7324c055802135f82f4c550986f4e93b1a186c9b495cd8b6396ed89ab088b95e6176c0b9e290ccc69a528c521cd1bff19935ac36836"
+    },
+    {
+      "projectID": 313970,
+      "fileID": 6461960,
+      "dir": "mods",
+      "file": "Apotheosis-1.20.1-7.4.8.jar",
+      "size": 2803994,
+      "hash": "5ed8c17cf62837bb649d1054e3e4fe93c4d9bdec98fe9f332e2637a260da30da",
+      "sha512": "40709a506f96e407d0d34f07e38916bd7238b2b56d54e806063fcc99ccc9fd97d8913afa57c5edfe58f71e2ea5f67c07510a8b5130cb8d9e16e7142b18e4a96c"
+    },
+    {
+      "projectID": 542360,
+      "fileID": 5777945,
+      "dir": "mods",
+      "file": "Aquamirae Mod Boss Music Tweaks 1.20.1 v1.1.0.jar",
+      "size": 7911875,
+      "hash": "289936555f065937bfb29960ca360b5ee691592a6ea8bd13cac60e0e53a9d4d1",
+      "sha512": "a028a33bf6cee2aeb1608afaecc91b0a38506fa99451caf980105e6ce4fe35e644cc2bced39655b6e0c7d66a5ccd6973710a2eaf2e315a6c17ed1b2f5b4b8381"
+    },
+    {
+      "projectID": 423602,
+      "fileID": 6510157,
+      "dir": "mods",
+      "file": "CameraOverhaul-v2.0.4-forge+mc[1.20.0-1.20.5].jar",
+      "size": 139336,
+      "hash": "960ff93a6a99ad39887eb0e81179bfb4d9860190513ef9008d5718b8817b0fc7",
+      "sha512": "aed432cb50cbf24b6c1155b4234c4669caf02daf0156c3c9d970ad491433d02aaebd2c50c453d16e7f7581f6d54721cf4f25134e0a410a4d28c4abbdd2635a90"
+    },
+    {
+      "projectID": 495476,
+      "fileID": 6387081,
+      "dir": "mods",
+      "file": "PuzzlesLib-v8.1.32-1.20.1-Forge.jar",
+      "size": 1342204,
+      "hash": "614741d2c4eeac0f01ceba8e6d0bbd134e2a501edf93a958da78e700933a8490",
+      "sha512": "f6420b4884583727ee66d7410ce5ad3ce2a5fd9aed49700ea4bba1fd944a4b63d2d3f15a3d0d64afa2ec1aa261f8ef52b6277712c7d19e6dd31ff9d9360f05ae"
+    },
+    {
+      "projectID": 1076521,
+      "fileID": 6361893,
+      "dir": "mods",
+      "file": "better_hp-8.0.0-1.20.1-forge.jar",
+      "size": 18652,
+      "hash": "93904d62304acd0b84c2b1e93df630eae909ed125961ea426f29071955462e65",
+      "sha512": "97ef7981d5ace647055d992ac741924ee5bb9aa753e492b385633fa843eb4268e4a298190f34d4d8fa5efcfcc414e7fd4dc0e375cca121f4173d046756c52fab"
+    },
+    {
+      "projectID": 404465,
+      "fileID": 6807424,
+      "dir": "mods",
+      "file": "ftb-library-forge-2001.2.10.jar",
+      "size": 791875,
+      "hash": "c721880edd4f3a78965a350b2f12c6fe05f74dba4037a2a08fd792f9cbb1db97",
+      "sha512": "4238fab05d4fd6406f77e4b032e3a38d7d29e08681d4082538acc33a885ef51e7443c45e120cd48b86f830ca28dae928b0199bd79590d231fc9bda172bcb3d05"
+    },
+    {
+      "projectID": 336184,
+      "fileID": 5600004,
+      "dir": "mods",
+      "file": "EnigmaticLegacy-2.30.1.jar",
+      "size": 7276807,
+      "hash": "cf8488350ccb03fdc5e1f3508a30137234b6dc85ea258b9ee37ceaa485f34024",
+      "sha512": "f9b8807349f6c65b7ca88fd58b229b11da4be1091f6cb364781babd3813b2649d4cf3f4904fd60328e4b82561ed14d1b1aae97eac40909f3d3914277a92b888b"
+    },
+    {
+      "projectID": 1170464,
+      "fileID": 6672093,
+      "dir": "mods",
+      "file": "reskillable-3.3.2-1.20.1.jar",
+      "size": 157938,
+      "hash": "8d4b1ad5da7c29f3ed86423f462a75ac89b243a9a39b5c930c22faf5b725f962",
+      "sha512": "1ab3e641e2e21cc3375201de07676d324b5cd1a01fcaabe00bcf3c6a11d3dcf7a59ead4c78d77062a06e3eea211db0a3095e0b26be31cf5b1c315194e7ba95bd"
+    },
+    {
+      "projectID": 1269720,
+      "fileID": 6550111,
+      "dir": "mods",
+      "file": "lootintegrations_stellarity-1.0.jar",
+      "size": 5495,
+      "hash": "244ae2f33238c47ad50a72cdac4ec0bb80bc6fd849c449923744ee01bec12c0d",
+      "sha512": "254a8fc05205faca8840f303481c1ec273eb7dcdb4380051f0750ca409edc85ecdb87b096f3c8769b7a6c557b05276647f3263753263f4af9f17fcb2663d759b"
+    },
+    {
+      "projectID": 283644,
+      "fileID": 6274231,
+      "dir": "mods",
+      "file": "Placebo-1.20.1-8.6.3.jar",
+      "size": 282474,
+      "hash": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571",
+      "sha512": "c23990465e26336f476c3b05a897bcf0c8660ae7338756b325f6bf81d0dee34b609474c62293f394acac818637ab03f92c776d104c8b8e86f3786395f5c4d623"
+    },
+    {
+      "projectID": 715660,
+      "fileID": 4686579,
+      "dir": "mods",
+      "file": "Obscure-Tooltips-2.2.jar",
+      "size": 91788,
+      "hash": "f3d8a492c1f23286ed058103aadc6a4b469387b2bcad6ce2fbeab50b737e451c",
+      "sha512": "ef9b14b01eabd4c68b743b6b2ebe3739e8ff3906b936ac88885333eb49f4a7927d2845609d6a297a131836ea12e9a9ee6cbb16865bbf44e75d3ce42adacc637d"
+    },
+    {
+      "projectID": 659110,
+      "fileID": 5558225,
+      "dir": "mods",
+      "file": "RegionsUnexploredForge-0.5.6+1.20.1.jar",
+      "size": 5726781,
+      "hash": "5ba96a83d12c0e2eb3b22c0fa11262ff6d49ba8d2ebd03e1c59ab47ea7dcc2c6",
+      "sha512": "49a271bcea07975736dc40eb33af75ee0e36b7262d51be0f19a4b8aae5a2421532664a18111c309d5b8b897fe38f5ffd84bff19d8e654cf7b9b4b0bd20a07443"
+    },
+    {
+      "projectID": 367706,
+      "fileID": 6785137,
+      "dir": "mods",
+      "file": "fancymenu_forge_3.6.4_MC_1.20.1.jar",
+      "size": 3573433,
+      "hash": "158c34e7fdda32704f87f1db84d879ce3a2d702d68209f812699b98690700c92",
+      "sha512": "a63c8caeb1b39d2161c6836e1fb7b4ec0d4faa37230039fcb6bef6c6a3b4ccdf736d2f8140c867e7f70b64012aabb7817fabfa0c6222a2547b512a5a58ef18f9"
+    },
+    {
+      "projectID": 1070811,
+      "fileID": 5567243,
+      "dir": "mods",
+      "file": "ReBroken Blade-1.1.jar",
+      "size": 948211,
+      "hash": "7bb61fc2086f9241b412ecdd1988624c112839deebc60aef5e73515d3a3245be",
+      "sha512": "6e15d936db324f2e310fec9a107ce4ef1359b6add37c9bd1122c63d80c6a914f56ad609bfd52f8d76fb81a8e155145eafee5fa45ca90ba572e683a76e8695c73"
+    },
+    {
+      "projectID": 931345,
+      "fileID": 4831219,
+      "dir": "mods",
+      "file": "ToroHealth-Unofficial-Forge-1.20.1-1.0.0.jar",
+      "size": 104544,
+      "hash": "e414261eeecc132a47892be1a149a1cc691f87f1dab1b495f3980b9bb93782a5",
+      "sha512": "dbfc0101e42737940690ea9507fa1269e3510042de7d3c85de5baf1c06b145f66402b4838852ff877ccc6f4d5f0265a5256fce2751fe9744b0e7f74498815396"
+    },
+    {
+      "projectID": 265917,
+      "fileID": 4999754,
+      "dir": "mods",
+      "file": "jeiintegration_1.20.1-10.0.0.jar",
+      "size": 26940,
+      "hash": "0d83bcb477d761a73cdbb37f723a5d994e61a389340e219e5ce8dc9618be933e",
+      "sha512": "792d384da6e9b7971f70fd6dbc5c2e61112a9bba5dc1fef9ce3718523634894980aecebe6835a81afe63f8437e1b26bacc3d367c28c168b1d149164eeeaeb5b7"
+    },
+    {
+      "projectID": 421850,
+      "fileID": 5769971,
+      "dir": "mods",
+      "file": "YungsApi-1.20-Forge-4.0.6.jar",
+      "size": 370524,
+      "hash": "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1",
+      "sha512": "7d83d94a90e55a712f6508485c044ff202916e9b9b9166b75177cb8f2eb919543bbbe1547d11c41cfd4763820f934235f47c0b26dd9e89bc1030954afa9fb889"
+    },
+    {
+      "projectID": 1128235,
+      "fileID": 6776926,
+      "dir": "mods",
+      "file": "dungeons_and_combat-1.2.1-forge-1.20.1.jar",
+      "size": 12358017,
+      "hash": "98581b0277eb7f50f853828102055291904a43911798e543972597586a7cdaf7",
+      "sha512": "dbf8d574c1d8b5445e2ca9fcac056693413721bbd6657c3389df0a83246ea17760497f2bcf7b54784cb1844c09a1882d4a00742c73651155630c3a090036a9ef"
+    },
+    {
+      "projectID": 1152648,
+      "fileID": 5962364,
+      "dir": "mods",
+      "file": "illage-and-spell-age-0.5.0-1.20.1.jar",
+      "size": 492132,
+      "hash": "e516df4649e2e1c906a5b22ab862f3117009fa20491f9bf726ea37944a4ab61b",
+      "sha512": "2fd14ad4651cb8be732dbf8f8ef37d17589f2f63d964a3aa31bc4db884f074a4c1231cfe13ae6e85d50b5ca3a1d2b9292487b572ae5bec36d77b7636692db680"
+    },
+    {
+      "projectID": 264231,
+      "fileID": 5633453,
+      "dir": "mods",
+      "file": "iceandfire-2.1.13-1.20.1-beta-5.jar",
+      "size": 21854126,
+      "hash": "2b80245fc9b7d6fdc61d71f9892f4c6114eb7f303f65634845aaab25f84d1e82",
+      "sha512": "9e3559efccfb898a1f96c16910c07d26bafa730603a335db04df5a1ef511bd2e60b6bbb788c12aa80b12c8ffd8228e7eddf840f90f356577bfd0e439e24eb4f1"
+    },
+    {
+      "projectID": 306770,
+      "fileID": 6164575,
+      "dir": "mods",
+      "file": "Patchouli-1.20.1-84.1-FORGE.jar",
+      "size": 642711,
+      "hash": "9cc38ebb5e29b350222e337b7a5a2ba238c802230a89434ce00e90ee3026d056",
+      "sha512": "d87143ae5dc979e8d65dd35ff0916077a355c503c4a906bed0d9dbe600ff0602e5296800cbdf2260d47033f664691b54e1b18a1b9835339c4e13d69fc4251f1b"
+    },
+    {
+      "projectID": 245755,
+      "fileID": 6856603,
+      "dir": "mods",
+      "file": "waystones-forge-1.20.1-14.1.17.jar",
+      "size": 518286,
+      "hash": "079aa58d6e95bee3caff622e10dcb6504efef43b803c7c21e2551201bd1ca78c",
+      "sha512": "7b4f377702f144dcd7f07c54712b2842c1461fe6fa11c30e2f82317b88515e9c98041bad2d42362806d7584ffdf6c65b57cab33c2af396751587da483ac0afc3"
+    },
+    {
+      "projectID": 501159,
+      "fileID": 5865191,
+      "dir": "mods",
+      "file": "Boss Music Mod 1.20.x v1.2.1.jar",
+      "size": 9019150,
+      "hash": "daea397b721fc913f40bd8cc41c772222a1351458f2b5c0b99977be6d04fc8e7",
+      "sha512": "4e95919a60ad93388290ea91279f0f2738a091d658cee4a520375ed083e2ca716b1688ff05590d1daaca99be6d1e7aadc9bb8219447668a5d28103d85319b68a"
+    },
+    {
+      "projectID": 531761,
+      "fileID": 6841886,
+      "dir": "mods",
+      "file": "balm-forge-1.20.1-7.3.34-all.jar",
+      "size": 597277,
+      "hash": "58b36a6d2ba09e82a3ef232ceb330dae617b04310719e127cffca3b5ea75c919",
+      "sha512": "33d630e03cb00635f2a92990f9bc9671559dfdd76a069ead63b58d46f7859b8d8736f7703cfbd42527c83c9b11d4d03d22d73af2991d7dd009e423dd5280f41c"
+    },
+    {
+      "projectID": 1046916,
+      "fileID": 6837162,
+      "dir": "mods",
+      "file": "traveloptics-5.4.2-1.20.1.jar",
+      "size": 28428374,
+      "hash": "9f190321a65b071c2b9a12c6f72254637a1cd50945d1eab272ce63390a549a4c",
+      "sha512": "eca51c05c86e152db8f799914d666a4bf760468dd834585d29d4562f02e968d6a7f63f952f04deedf061deb9e61b4d0e8e37f55528924371b3753fd04ceacba7"
+    },
+    {
+      "projectID": 686437,
+      "fileID": 6833957,
+      "dir": "mods",
+      "file": "born_in_chaos_[Forge]1.20.1_1.7.2.jar",
+      "size": 11816101,
+      "hash": "72bd70ea07a5685818b89d293cc3cd99ae50411ad7a8a6625281380f2e3d54de",
+      "sha512": "c4631c75ff8f018033340dc1414b46daf97eefaefb070330285b4bf449b6ced3faeff8b6cb684fc427aee2a46ef453d21c2d0ebb313f7a3e561769347cf437a8"
+    },
+    {
+      "projectID": 921600,
+      "fileID": 6095880,
+      "dir": "mods",
+      "file": "eeeabsmobs-1.20.1-0.97-Fix.jar",
+      "size": 28960284,
+      "hash": "f0849cfc6f02683bf0c9ba2d39992d670c5188e0d5fe15d66b9d4afc8590d948",
+      "sha512": "d428671cba959aaedba1b38aaa8232d846d41bbba60c026f023128dbbf642d3b013364a8f6ccf18e12b371ec31ed69fecabd1676eccdbc38e719fe60615f0e60"
+    },
+    {
+      "projectID": 855414,
+      "fileID": 6833927,
+      "dir": "mods",
+      "file": "irons_spellbooks-1.20.1-3.4.0.10.jar",
+      "size": 8784874,
+      "hash": "a474b1ac73d909867fa694cf5a6631ac5166f48660bdc7ede59bcc2104dd6302",
+      "sha512": "d68f671c8a30df3b2044de29a9ddf51b9f5f4eec7358c50d04cf3f7269a5f160a855cebf2b32587cc1ae1ac8957e54bf4f075ec66c3d5ac61dbc9c6f5b36ee7b"
+    },
+    {
+      "projectID": 243076,
+      "fileID": 4844585,
+      "dir": "mods",
+      "file": "refinedstorage-1.12.4.jar",
+      "size": 3300191,
+      "hash": "d8ae3926c2121336efcd6956c43d91f21ce405b77ac7c7201c559d4c19f380d2",
+      "sha512": "c5567666f7337c2c260bd8de96fafd8ebeddd33b0df61b76cb70f7b3940dafb5f40c082b0d897677aa47264f06c800ee24890db9e02382e9c55039e9d1248ef6"
+    },
+    {
+      "projectID": 321117,
+      "fileID": 6887730,
+      "dir": "mods",
+      "file": "travelersbackpack-forge-1.20.1-9.1.40.jar",
+      "size": 1251661,
+      "hash": "003a18a94c9890e5eff84dca139ff773727002ef12f3350ef8d320f58c0de918",
+      "sha512": "7b3386209f620770cb8498d2f9394308c6d2ff855852e14df0fd9ca8daea9d813714929275e59edb1d613686b48a8652b81ce7a1aa1aeaae598f6d808e5c1e4c"
+    },
+    {
+      "projectID": 908741,
+      "fileID": 5681725,
+      "dir": "mods",
+      "file": "embeddium-0.3.31+mc1.20.1.jar",
+      "size": 1320675,
+      "hash": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+      "sha512": "ffbf2da4685260a4d5c14c621708bd20722563f084f042d3dfb0a7b87f048e39299648c854a93939129da0d23a15a91ec628560d601e76074b08e275f6e132e9"
+    },
+    {
+      "projectID": 938643,
+      "fileID": 5109692,
+      "dir": "mods",
+      "file": "melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+      "size": 37178,
+      "hash": "933e2a7e79c4594f965f7f7d00b1f28a98ec2a180ad8f9f90310a266fe5cf5d8",
+      "sha512": "43c60d0cb98b1642d663e3cea68d50c01e9be82361851bf40c5c869e6593499aaf4b410d891d07a083f3c4b2df7fc06b2f8fbaa3c661a5061d46e250c017d30f"
+    },
+    {
+      "projectID": 790626,
+      "fileID": 6837713,
+      "dir": "mods",
+      "file": "modernfix-forge-5.24.4+mc1.20.1.jar",
+      "size": 880557,
+      "hash": "98d77cb29c718934b1d5d465d3725a0de4284bf3c8033d6553a7dd3b15956fe4",
+      "sha512": "8feb0282084196571489b6c1005c32ce4a3f03a6bff05c2cfe448677e4e36d6580f5f0eb428ef839de1dd9c307bfbd15567fd508fb405d2ae7eaec90796e9b14"
+    },
+    {
+      "projectID": 256717,
+      "fileID": 5278538,
+      "dir": "mods",
+      "file": "Clumps-forge-1.20.1-12.0.0.4.jar",
+      "size": 20299,
+      "hash": "1d1cfcf386f182b1d0bdbe4bd4fc57b96234e8c7468e95e1575ad4dd6433243a",
+      "sha512": "8519f95133e1bab4163b44d39fb5c7bf5968be340961df428d9b98ab92f6f75641d76c81f632e5f86e244b429321758957d6e8c5d0e0007f498259697bfc7018"
+    },
+    {
+      "projectID": 832754,
+      "fileID": 5180289,
+      "dir": "shaderpacks",
+      "file": "Shrimple_v0.11.zip",
+      "size": 10529242,
+      "hash": "864ee6d0826ead8f261bc552045bb7abe240e6e8f5a49eed6f29e057cbc656f5",
+      "sha512": "c900917d537ec1e0e64ba7ef86ef19e8b89c0ec9788fdb0b96fb97324a8084eaa9d4ea484a8ae983a77553ad0ed262b120a21dbfc2f38a81bbefaa5a75f79204"
+    },
+    {
+      "projectID": 658587,
+      "fileID": 4587214,
+      "dir": "mods",
+      "file": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "size": 181437,
+      "hash": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691",
+      "sha512": "cb9f6a3aaa943823a85fdd716ddb3c7623af2b3520926c3a98d170c52d31908894808fb61c52bea39bae622dbab59d50b4bad56f7ca0533a9c3350d412c33729"
+    },
+    {
+      "projectID": 519759,
+      "fileID": 6807697,
+      "dir": "mods",
+      "file": "map_atlases-1.20-6.0.17.jar",
+      "size": 738103,
+      "hash": "1ac07f5138ea65c0e9a0fcda7bfd7d805fbd69875fe0197283ead65ed60bf690",
+      "sha512": "1229057eb163f02ea45720192e8a6377d311fd6d80ee83407fe5b90ae62e73f67807bbce79e6fd169e5f854329a50871cce8af7aee10242de922be5d73484eb1"
+    },
+    {
+      "projectID": 289412,
+      "fileID": 6829212,
+      "dir": "mods",
+      "file": "ftb-quests-forge-2001.4.14.jar",
+      "size": 1222711,
+      "hash": "0986ef763a3255f01d34c0b863e7323420744e9c7186677e61782b9ad91f2743",
+      "sha512": "91a442d7f4929f216b7c572ae02f032119d61dfaf9cd366114f27ae77fb2656f6a3fcfe64d4ac4ec47d5893179aa2d3d3906cc277710be79882eade54c4c1d8a"
+    },
+    {
+      "projectID": 1113130,
+      "fileID": 6858553,
+      "dir": "shaderpacks",
+      "file": "Mellow Shader v2.1.zip",
+      "size": 326550,
+      "hash": "ed882701ba72e6fceb1d105ff07c5191923b7eceef6975363c8ed57afc167ce6",
+      "sha512": "4743f583a9191bfeedda648c3faf7742aa5a9b130d82ec0ea0f89a6b9b7f51b030ae4dca49f07339fd90fae14335d1b167379cc0793b4fc44c1be23738cc3c12"
+    },
+    {
+      "projectID": 1103943,
+      "fileID": 6834102,
+      "dir": "mods",
+      "file": "obscure_tooltips_fix-1.20.1-1.3.0-all.jar",
+      "size": 663862,
+      "hash": "2a3a844d61b2f36a188cc990d7cfbd7f1301326aeb68a2643ab04049c2dfc700",
+      "sha512": "2a2d860b718a381fadc1e4dc7087cd95138a22bede1d67b2d38524d992fc5cbe225ec43fb03508d97ad6c3cbba915d91249951ed7e070e3a2fb14ea2603d5309"
+    },
+    {
+      "projectID": 580689,
+      "fileID": 6640968,
+      "dir": "mods",
+      "file": "lootintegrations-1.20.1-4.7.jar",
+      "size": 42220,
+      "hash": "88dc2701f90c04a4fa343be11ea0c21cbda1d675cba514f201946dcd8eae17ea",
+      "sha512": "6c57ac2fecb1f0d79c27a552428a138c66e6f5e4a8b2e54754aabf0eec54c646a57b4794c1950bde85509430fe3a992d3381a7fbd133746d645f5d18a5a4c24f"
+    },
+    {
+      "projectID": 416935,
+      "fileID": 5189548,
+      "dir": "mods",
+      "file": "valhelsia_core-forge-1.20.1-1.1.2.jar",
+      "size": 203313,
+      "hash": "d52ae1941c76ff57ee61943b38b5ae95a1e4bffa39604946bee1cfe52964f690",
+      "sha512": "cf8ab2951432209e83be5ddfd9eddc8c31d9e01b64d66194bb2c9dac0894309075839a7d1f9a9356f8a6f1ca76f4d8d6b3736123767a920f403173c1b7060bbf"
+    },
+    {
+      "projectID": 817423,
+      "fileID": 6849107,
+      "dir": "mods",
+      "file": "azurelib-neo-1.20.1-3.0.15.jar",
+      "size": 1283810,
+      "hash": "f2b98fd0c4a5ad48a84fd159e9a7b0fa1d1db497849edc094d6682cff143ec52",
+      "sha512": "bc8e5d09310385920ca0709ff1207c3334830d32c420714b395b25e83b51cbe5e127dcbb5226202f248f3cf391cca21f715a0a5fddb18d4d2623a697ab06d36d"
+    },
+    {
+      "projectID": 955605,
+      "fileID": 4992038,
+      "dir": "mods",
+      "file": "CerbonsApi-Forge-1.20.1-1.0.0.jar",
+      "size": 134593,
+      "hash": "b764f411ddcf4612b27774166d227d3bc92741e1a89ac0590aa3dbba432ab249",
+      "sha512": "f0192183394f31e0e5025526b23f68ea0a01904ddd25153bba50aea02a930033f7fe7491c90148b34aa40832f523958c5f603d0511a3f3fa2c5083b5bc6cb0fa"
+    },
+    {
+      "projectID": 429235,
+      "fileID": 4810975,
+      "dir": "mods",
+      "file": "ferritecore-6.0.1-forge.jar",
+      "size": 123034,
+      "hash": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+      "sha512": "a1960a7c03dc32d4ccaccaf28afdd9b078758bbd62d15a91d4039a83fa9397a098e89b69591f6bd5190254d9ee97e502504154b9aec764adb8c65f000b75ba2c"
+    },
+    {
+      "projectID": 678384,
+      "fileID": 6833503,
+      "dir": "shaderpacks",
+      "file": "Solas Shader V2.9b.zip",
+      "size": 1400396,
+      "hash": "ddd5a4e80333a811893946dbfc4ea9285adc60060428b135014726cb7e7efe8c",
+      "sha512": "ac5ff7b8df0984daca90be7700af4d7ca589e9d3136fdee33fb340087ab69ea9a1d6073ecfa050f9ccfffafdc1cc95316bbfd89bb60ac375870ff0aa5d002827"
+    },
+    {
+      "projectID": 248787,
+      "fileID": 4770828,
+      "dir": "mods",
+      "file": "appleskin-forge-mc1.20.1-2.5.1.jar",
+      "size": 47428,
+      "hash": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426",
+      "sha512": "3176f928fb6c60d27f5edb610ca4ab0236175404eebf32797a1ec6cdd794bb294a260231579578536d03571377e43c6181adc75d8dd2c0733f17fce4f7e636b9"
+    },
+    {
+      "projectID": 838573,
+      "fileID": 5313631,
+      "dir": "mods",
+      "file": "attributizer-2.1.jar",
+      "size": 55385,
+      "hash": "c286bf6cfa2aad1405ab5685c435a97304f9f425ff90182aa652b9e808727980",
+      "sha512": "f9ba9c9c00a2fc1ed771dc5bd539cb059edd4a913d8068ec7d2312e24957db12c319d878da60c6bf0e990b5989f8b2aa1b69ba58fd6a8176f06b779a5612e756"
+    },
+    {
+      "projectID": 442508,
+      "fileID": 4983862,
+      "dir": "mods",
+      "file": "DungeonsArise-1.20.x-2.1.58-release.jar",
+      "size": 8762342,
+      "hash": "f8f1254dbe7ed7c1d5403f20361a36f0d0587c82b71313e3f427c7f1ce7c8a90",
+      "sha512": "021bc9558af43492c45c05874fa9f2e87f1e90298b70681f8d3b845716d29b4a5eae57d06c3c4308fd7d7cd45194dea513e78c891d1f546a8f5474acc204153d"
+    },
+    {
+      "projectID": 60089,
+      "fileID": 5338457,
+      "dir": "mods",
+      "file": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "size": 76237,
+      "hash": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08",
+      "sha512": "a3bb0272c0a1a3be9250dfee030bb8f86217fa6a32bd534be8c940fdd8c466c800c2df85874877983ced36ecfc28c8ced6c0d42107c1ab621385b4be9a7c65eb"
+    },
+    {
+      "projectID": 890127,
+      "fileID": 5761411,
+      "dir": "mods",
+      "file": "Connector-1.0.0-beta.46+1.20.1.jar",
+      "size": 5043384,
+      "hash": "2e256f5a6e4685e59d2bf1d8c7517a7a712654585207407549653c7b4c4c397b",
+      "sha512": "f47af89bb700a8c85bf2209d54a302adb62f694d8cb5df60fa02794e7c04e4b0a73289639c2c5eed17d7ad0be6ddcf93e5b7eda4365aabf85567afb251280495"
+    },
+    {
+      "projectID": 419699,
+      "fileID": 5137938,
+      "dir": "mods",
+      "file": "architectury-9.2.14-forge.jar",
+      "size": 580602,
+      "hash": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+      "sha512": "cf67f2050cafa00f0bee42e6d7bef77fdb808ac4f71742f7b4d6d5c1e6ffb49561a5a252f332d2b78a9767bdb5faa284611790dba303fbdc736ae36d794f61c7"
+    },
+    {
+      "projectID": 450659,
+      "fileID": 5566900,
+      "dir": "mods",
+      "file": "smallships-forge-1.20.1-2.0.0-b1.4.jar",
+      "size": 1816687,
+      "hash": "f79a4dcab3e1c8e4d14467cbfa655f4a16e0f0d0901e8f9bde9e3f5e36735eff",
+      "sha512": "96eb4b05e2ca71e6f608811da0e1687a9744421b84e7c876e9a36cd2cdc30bf3c7174525c0915f87be30bd840d39f7b7aa8e0dde19747a495ff5c1a57b701dac"
+    },
+    {
+      "projectID": 536254,
+      "fileID": 4616373,
+      "dir": "mods",
+      "file": "aquamirae-6.API15.jar",
+      "size": 17317836,
+      "hash": "6f5d9a0c9d48c1e3c6f79ae9b1ce67e41505524ed3923742313d83884c8e7f48",
+      "sha512": "9a134941b020d33dcdbc8843eefcb3bfa9f5e68a7269b2f48f86f8c5dae1d0759c8431a94e77377ce001b72ef11014728bf83a2ac9fc590bf94496f4aef47ef7"
+    },
+    {
+      "projectID": 1110803,
+      "fileID": 6619700,
+      "dir": "mods",
+      "file": "darkdoppelganger-9.3.2-1.20.1.jar",
+      "size": 4458561,
+      "hash": "30fafa911403045667e3669d058e0c87f15a773df6ce84e4d8189d1d9eb33200",
+      "sha512": "bc7fe8022930fceab1590cd7df91679d0b52bb8e8009ac6f37d9e1d786d862b2f631f4c62bd96981936b8b3eef74fd8b1b01de28d3ecff02485824f91671f4a1"
+    },
+    {
+      "projectID": 1128348,
+      "fileID": 6307807,
+      "dir": "mods",
+      "file": "mowzies_cataclysm-1.2.0.jar",
+      "size": 29105,
+      "hash": "7000e49b13c0fb484f288f061cb58dbc8d82bc666fe5c9d0013d59fb62da7cc0",
+      "sha512": "813e340727547773595a21c33ec79f619ffa5ca50fcc86decc1bd706a021133f4de9ca583fb6ad99f9b577335eda9c365fe538ae045c9998667a7f0200492cb8"
+    },
+    {
+      "projectID": 661293,
+      "fileID": 5654964,
+      "dir": "mods",
+      "file": "SmartBrainLib-forge-1.20.1-1.15.jar",
+      "size": 362338,
+      "hash": "665f65f77cc36379a9ae11c09db5d9efa1ad4f8d017edc8f65903ff27cacdb1d",
+      "sha512": "d54142e8c8b28fe3ce5399e416df7d4a1fa1d6bb18aff66c6029bc6201dd64028539b72d0a42081a7e248b798f64ffac35f79641053249f31c0d4dac1cd28eff"
+    },
+    {
+      "projectID": 889079,
+      "fileID": 6885853,
+      "dir": "mods",
+      "file": "fabric-api-0.92.6+1.11.14+1.20.1.jar",
+      "size": 3065813,
+      "hash": "9b140af437581d32e5ee17d20f8fe882000e6a34cba85c152ae5bccc9570cc03",
+      "sha512": "3b84ea415d9255861bcbf78cfda3987b78aa452361bf44ba6a0223501a25ab5c5c55cb0eac6f460c88b8cec958f2b59211e488277c26e3432a08196f62049e7c"
+    },
+    {
+      "projectID": 239197,
+      "fileID": 6256146,
+      "dir": "mods",
+      "file": "CraftTweaker-forge-1.20.1-14.0.57.jar",
+      "size": 3267904,
+      "hash": "b53fb36c00e026904c5937f3e84185359a3d4da97b11a1a8f2c425ca8b46d953",
+      "sha512": "3c4d03557f04ff9e85021fdec66817bcadc69211ae4ca4a70da36c867dcce94d5cb1b4a88fe7ffe9ad60ae34c6e87b26ddeb2c6550857d6b3e78cdd18bde7e27"
+    },
+    {
+      "projectID": 1092607,
+      "fileID": 6886870,
+      "dir": "shaderpacks",
+      "file": "Pegasus Vx (v0.3.4).zip",
+      "size": 304676,
+      "hash": "7c42fdf78141b2ac5ff3aa230e25f0c78e8f4b18a29e37668e054550ddb1e4e1",
+      "sha512": "81e9ed459237a9ae4019c346800cc6c521c8922a94ae7827d035c3f90ad1cb230043c4d2da954cce7e96cd3efb43beb8efd8490f2d3501e5b13dbac56893cf45"
+    },
+    {
+      "projectID": 1087116,
+      "fileID": 5901370,
+      "dir": "mods",
+      "file": "gwolfs_api-2.1.7-forge-1.20.1.jar",
+      "size": 641532,
+      "hash": "3c3cb50bfd6b9b18d1bc8d001d05e01f439ed5d4a0094e064b8fb0474287c403",
+      "sha512": "bb1fcefd5da741044b1ad43345496a1619a7cd49aeba11825c1473e50b6fb0455e589df89c7e74d5da03e27b0d9b8129a9279f4d577a2ba9e628405e69016efc"
+    },
+    {
+      "projectID": 361276,
+      "fileID": 6330326,
+      "dir": "mods",
+      "file": "lootr-forge-1.20-0.7.35.91.jar",
+      "size": 458532,
+      "hash": "def6592e0162ea369d63e825abf0e6c60927eafed82772e821dc01cd9c4a5479",
+      "sha512": "9b576ec6008a5c86ce9ea218285bc133f49e9eaf8f4b854fa49170a9cc3c8de028b236f2e563493405732277fd1d2909520d5961076b3ddbffcb0c7c539b4826"
+    },
+    {
+      "projectID": 448233,
+      "fileID": 6780226,
+      "dir": "mods",
+      "file": "entityculling-forge-1.8.2-mc1.20.1.jar",
+      "size": 478568,
+      "hash": "b8eb1a4fe48779bdaefcda64468471da148d0eacf93570d55373d05418b2deca",
+      "sha512": "45c54f5f69cc75d0c9c79a716c182d3d9ee59d9883d2333030f191176ee70922ad281ea1b60d2f10bbaf8be96a3454c6d14ef484d1db49c153c97859dbc4ffb5"
+    },
+    {
+      "projectID": 326652,
+      "fileID": 5470032,
+      "dir": "mods",
+      "file": "cupboard-1.20.1-2.7.jar",
+      "size": 25983,
+      "hash": "63a1b6e8e9cffd53f283fae04f64b8d63dcaaa99fe0e383bb664f23ec87d395f",
+      "sha512": "1e3e3e39e3e54623c0538fada0be87c51fefb90594e961d6122b5d57a85b63b13853981928f734de26e1377403d26676eb0c85437b66a8d893e669ad7b78bf15"
+    },
+    {
+      "projectID": 308989,
+      "fileID": 5281700,
+      "dir": "mods",
+      "file": "caelus-forge-3.2.0+1.20.1.jar",
+      "size": 40125,
+      "hash": "37495445e79df8b30a3a038a0051f3c8aa8447f91a9d0aa0d20baef69dda9368",
+      "sha512": "c2cd101a569fc124a3c25b692cce5825ebfce908985532dba6cb694407da09404654c7c9877ac0295327eb3351fca1d3a6088ca23ef98f76d3eabf7ad4d7d5ff"
+    },
+    {
+      "projectID": 700723,
+      "fileID": 5813449,
+      "dir": "mods",
+      "file": "loot_journal-forge-1.20.1-4.0.2.jar",
+      "size": 40298,
+      "hash": "0a0ef77e9567222ccdf89815958a8a50962a66fccfe9190cb3535c2625a2106a",
+      "sha512": "326a9831d1c9af0501b2834dc8bb0b923209df6b00507422855871eecac6eb4753db26a1e8c183ccd26d678500ba38a951eda4d8e0098eedeba440bf0a83314a"
+    },
+    {
+      "projectID": 639842,
+      "fileID": 5625757,
+      "dir": "mods",
+      "file": "bettercombat-forge-1.8.6+1.20.1.jar",
+      "size": 1050118,
+      "hash": "e147e13732e0fac83aee209487fdeb10a03e52c33e1b1439dbce01a80f3e8dbb",
+      "sha512": "24b3acd2b1ff3e24b2828ec003bcf2f5af7b4556be728996ddc8bdca3244bb92e91ef76f3c1bc10a15a5e59cd80b388f4994097fd258aadcb7abb7f3bd6959c3"
+    },
+    {
+      "projectID": 638417,
+      "fileID": 4616364,
+      "dir": "mods",
+      "file": "obscure_api-15.jar",
+      "size": 497136,
+      "hash": "dd31231b626b894d89747f59d090887b8a956313f1e1f07e5a57b5086ebba301",
+      "sha512": "6946c2f32e09c186b3391e87af82cbb518c506201563818876388e22865449bb3ba54d48c5742b6ae3355102ad2ba7d36ad83b5370f03282d9cec879e56227ea"
+    },
+    {
+      "projectID": 532727,
+      "fileID": 4601234,
+      "dir": "mods",
+      "file": "libraryferret-forge-1.20.1-4.0.0.jar",
+      "size": 190536,
+      "hash": "355f5000b56d6f355338bd494fcdb822f36e29cf9e3c27ebcc7720402a804510",
+      "sha512": "0b7e2e52459fc72f2f952918708dade810616b62d18da1c9e9153aac0129f3522bbb80617bbd7d8e0654773ccbb73919a93f57849e97dbd74a52bea8bfc222e1"
+    },
+    {
+      "projectID": 227639,
+      "fileID": 5468648,
+      "dir": "mods",
+      "file": "twilightforest-1.20.1-4.3.2508-universal.jar",
+      "size": 23332091,
+      "hash": "0bdc89263616d1b35c32ef82c5e9c14cbd20368e2fe8b468c72a28320be7a778",
+      "sha512": "340b42ca27cac8c011a97eff5999b675e5f7e13f9d5b035ca94767ce3868d2168dd3ad81448a2d5e7bdf06cf08ed6b4bcf90edf8df68e452d222448868aa6a7c"
+    },
+    {
+      "projectID": 591388,
+      "fileID": 5351562,
+      "dir": "mods",
+      "file": "Incendium_1.20.x_v5.3.5.jar",
+      "size": 4638945,
+      "hash": "96068e4d66ea503efebb1e31d28c2d6ce85db749049463cab9f799c8c0ae1e75",
+      "sha512": "04944dcbf3aa7ee8ea8785549e00f74a417ca17aa5760593e39090733ab0a9e38ebce078e4f5af544030759a5459c371003601ff5a7feebbc09765f8c712bb25"
+    },
+    {
+      "projectID": 240630,
+      "fileID": 5057220,
+      "dir": "mods",
+      "file": "JustEnoughResources-1.20.1-1.4.0.247.jar",
+      "size": 276231,
+      "hash": "311d3a83db489d27b96cd15deb690ce64c78cffb552c25c3dff85956a14ec09e",
+      "sha512": "4e26378531cab5b96440106c26ba28811fc309e91067dbead0e2929f5f7aad0ee0a7c9293efa7425f86417d718a282906e8c7e477f97e4e94135fd33fb59fcb0"
+    },
+    {
+      "projectID": 941573,
+      "fileID": 5057880,
+      "dir": "mods",
+      "file": "BOMD-Forge-1.20.1-1.1.1.jar",
+      "size": 1751110,
+      "hash": "4530411d4cd1004f3a6ad248c6bda667c364ee4fd345ceb7a20c947ef093e3be",
+      "sha512": "11b5a78c3b83cd281e64576f646becde1617bf882226340954cdf91fe09a579ad71c8404e2dac44a94652a9478ed211791b123c43233258a4d70f583785d8f93"
+    },
+    {
+      "projectID": 404468,
+      "fileID": 6130786,
+      "dir": "mods",
+      "file": "ftb-teams-forge-2001.3.1.jar",
+      "size": 248592,
+      "hash": "d6e3cf8d0bdae7f848764428c613ae2528aecf9d275b4169eb8e15da87b41863",
+      "sha512": "2cb200d5197e5baafa9e13e5c594a717c4f90aa17134e33207139f2280be5d2703e56139d24c96df643633c527c69d5bc5c9162ee929291ddd070b5e06a60003"
+    },
+    {
+      "projectID": 1157850,
+      "fileID": 6463089,
+      "dir": "mods",
+      "file": "wizard_samurai-1.4.jar",
+      "size": 1017844,
+      "hash": "941b2bf20283dacfc0bb13102ac283a064550fb73df0bee619d4deabc6876ae9",
+      "sha512": "79974c1727a749878c58b4da97c2b249a2f0b15decacbb20942b90cd6b1f0ba562b7c5fcb7e5a809f72e3adf7c9c80cd652aedf4c0a9e8b7df5307dd32252333"
+    },
+    {
+      "projectID": 551586,
+      "fileID": 6720983,
+      "dir": "mods",
+      "file": "L_Enders_Cataclysm-3.06.jar",
+      "size": 104755430,
+      "hash": "91f4df84a7e6cdae664e9a35416708a68c6afd27861bdf9968a1e96c62907d9d",
+      "sha512": "5646b6f643f043f16ae1e0811ec53fcb34014730cd3d0cca9d215e6abb9edef8232ca4a81c63fb061c3fbee0d2194c0f9a4671475710f4c103996938a29cfdae"
+    },
+    {
+      "projectID": 1030121,
+      "fileID": 6877827,
+      "dir": "mods",
+      "file": "enigmaticaddons-1.2.5.jar",
+      "size": 1004876,
+      "hash": "81f327e612fee58ada7f82e2d62e1cf10a2719bb7942b6a3f1441b5de671a517",
+      "sha512": "63e5b0d3e38918c5b3f4c1afe96e127542c09291bcf5a40d7842cce5ea9d92b4f71afeed71aeb613c884984d073b81db2989f1b16dc42fe670b165f39bdf7cf3"
+    },
+    {
+      "projectID": 1079714,
+      "fileID": 6156035,
+      "dir": "mods",
+      "file": "illageandspillagerespillaged-1.2.8.jar",
+      "size": 33578108,
+      "hash": "295bdc3948c4ac0cd2621d835324003441ad1ad61fe6e430e3a16419335cc133",
+      "sha512": "b60abe2ee3ed2581020f76a11dc40620f57401be248e6c53820a9f04d6bbdb75704ac7cf972a31d890ebafc231c58120b851c8936cd1d6236ec9cc1d7329cea6"
+    },
+    {
+      "projectID": 1010285,
+      "fileID": 5319593,
+      "dir": "mods",
+      "file": "fmsia_forge_1.0.1_MC_1.20.1.jar",
+      "size": 214526,
+      "hash": "806454189dbb35679956035a4f12bdd0a9e96e83b78271728ab59c52e1bbd6eb",
+      "sha512": "677be3b9e5258c48b2eee8db1a37d5e7ae838cfb02749c1d319baacfefa7dc3e3fb2005b1311034659df846f7d060632baa45fceda7f44ad130aa02e339989c3"
+    },
+    {
+      "projectID": 499980,
+      "fileID": 6891048,
+      "dir": "mods",
+      "file": "moonlight-1.20-2.16.2-forge.jar",
+      "size": 1310958,
+      "hash": "8f9282b58c052086747463895dddbfbe24f047f30eb492f14fc3b51100fdf60c",
+      "sha512": "5d35d77331f53356fc33f68dcd989edf1301c74e9f8eb37fca1d4bade37ecbeae4420edc23df3749cca1665b48e3877aa2c8125c55cc826f7caccf2fa620590c"
+    },
+    {
+      "projectID": 399558,
+      "fileID": 4684054,
+      "dir": "mods",
+      "file": "constructionwand-1.20.1-2.11.jar",
+      "size": 210312,
+      "hash": "b55ca6f0e734bad848adb06949675136f1d05cb4fb3efdde084c9842c40e1eec",
+      "sha512": "a029f801dbcfacd230650fd018f7424535454fb2062d796cbe9cd622a9fe4ae80cb0d7883faa2775c27ed73a21dffbadb44ddc32ce1293ec098654393e7b1c95"
+    },
+    {
+      "projectID": 229523,
+      "fileID": 5377672,
+      "dir": "mods",
+      "file": "armourersworkshop-forge-1.20.1-2.1.4.jar",
+      "size": 3565266,
+      "hash": "af032296c8e8b60f8170bf422fea340c990c0c92a6052ab52214891615664f37",
+      "sha512": "fcf19b8aa9d601a16505fcafd83cd66d0c3bccb7b94fa3453f335fe5a4057ef41b963404c86c36333f9ff6a4ec725f1911733492c38b3290d4920f73af6a10ad"
+    },
+    {
+      "projectID": 898963,
+      "fileID": 5634071,
+      "dir": "mods",
+      "file": "ApothicAttributes-1.20.1-1.3.7.jar",
+      "size": 227511,
+      "hash": "68487b11c0d4e2f67a85f2b04bf65e99ac15294f2923f4391f83e9542293187a",
+      "sha512": "d0b7a9dac9e0d34cdec49afd9a3c9f5382dcfac69b18a7c7a600d4537cf2653368a00333389c8e7c9fdacf952e0e4f921464309e257a3dd992f1ba26f4ce6836"
+    },
+    {
+      "projectID": 309927,
+      "fileID": 6418456,
+      "dir": "mods",
+      "file": "curios-forge-5.14.1+1.20.1.jar",
+      "size": 398066,
+      "hash": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+      "sha512": "1373f95fd111c977db2f6adcef8e4eb486a2d926a3e17374692dee4ac3d65857de6446c16922b531aa5ace2c23c666a7fcc28c720b2917c1e04808d15648ba87"
+    },
+    {
+      "projectID": 615352,
+      "fileID": 6563409,
+      "dir": "mods",
+      "file": "bettervillage-forge-1.20.1-3.3.1-all.jar",
+      "size": 2612506,
+      "hash": "9e8b26db627f1eaa6f4daa3a771c5ac844ec29249bc251273df394736451d3f2",
+      "sha512": "538d6b24fac78fc001be7df356f5ed0fdfd97d6ad048df613c3674dea58264ab8620813fbdd833de2a8e397b671053ed256ba16e4d429d23894126d9124a6a0c"
+    },
+    {
+      "projectID": 870903,
+      "fileID": 4579551,
+      "dir": "mods",
+      "file": "mixininheaven-mc1.17.1-1.20-v0.0.1-hotfix.jar",
+      "size": 5835,
+      "hash": "0e7f355c721d4ec0f60e0fd89058fd0fbe6d6705b7ac7d8138f8fce00fe1a68e",
+      "sha512": "1bfd66c0eaca14eafb1c7283ad08996ad97c65260d4c664ac9798638ee9dd972b576f9b6c282f0132ef0d5381f3a185dd7a67af42ce7b97671cab627631b6cfb"
+    },
+    {
+      "projectID": 627557,
+      "fileID": 6515577,
+      "dir": "shaderpacks",
+      "file": "ComplementaryReimagined_r5.5.1.zip",
+      "size": 456328,
+      "hash": "20897248a5fe91b33bf7fd4b75959c30aa2003df195297979a410ee37d3bb62f",
+      "sha512": "e3168c3e8b9a59e70dbc7dd27931d8b245e5b16b093c87f1dccd01edc3a8be0fb14153fe8175e822ea6463ac0d715de377d186455580915c6f9d98c02b39194f"
+    },
+    {
+      "projectID": 410295,
+      "fileID": 5028413,
+      "dir": "mods",
+      "file": "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+      "size": 625185,
+      "hash": "e78686b92c3761ec26eb9d3c53efdd3d6ca77981cbd3723995e1163b7103ae0b",
+      "sha512": "df79a0c64da14ca2b27dc04a72d85ce5c8e7c498e7b72da4d7bfddd592bb4bac165e70afe33fac97446e4996fffd8003350df07ede2a77233dddec77b8ff0ee7"
+    },
+    {
+      "projectID": 504908,
+      "fileID": 5065825,
+      "dir": "mods",
+      "file": "TravelersTitles-1.20-Forge-4.0.2.jar",
+      "size": 228191,
+      "hash": "e72bcce5e31ab2d5f09eff53697969b32e56c35801b3014e03d558b442b9d38b",
+      "sha512": "7cafbfc39305f3e384468db674e350118950201ba4d22b66ed95516a335aaad04765ae1e693b223c6c5beba404fc7411e9f78b4f962d7d9e51407b55233375a4"
+    },
+    {
+      "projectID": 449442,
+      "fileID": 5050834,
+      "dir": "resourcepacks",
+      "file": "IAF-DE4THR4SH-Dragonsteel-Weaponry-V-3.5-[1.20.X].zip",
+      "size": 134347,
+      "hash": "675265a75b9b963d207a108db8c7f35e14096518258bee448ae03c31f4499d20",
+      "sha512": "64c87badb8bc089c15fc6e0ede9f7001d14ee05c91c07719cb73a957c281fe0785221a8a2ec1704fc1d9ead3eee2b54657f92341b5eb1483f60c6ce5e6bfc972"
+    },
+    {
+      "projectID": 1105606,
+      "fileID": 6250758,
+      "dir": "mods",
+      "file": "iceandfirebettercombat1.20.1-1.0.1.jar",
+      "size": 5497,
+      "hash": "de5bd8b59c10470dfb862508bd024cf89a17c11a36df4fd8f441782e186718dc",
+      "sha512": "ba1d5a057240062cf7fe8e8b561453d302c7a30beb6e464571f47e42e46152491a207d49341fd70784b4cb08bb742b1ca29df35cdc6d1fefd5f8ce4dc312839a"
+    },
+    {
+      "projectID": 1101386,
+      "fileID": 5936315,
+      "dir": "mods",
+      "file": "travelersboots-0.0.2-1.20.1.jar",
+      "size": 16325,
+      "hash": "e48be40bf89396f6fc49f0740a36d24d0b5e97d6cd1950c985c3c94717430b92",
+      "sha512": "7843a07e8871acf8d070e03f34ba84b7384d7d1f356cae306c066dd076e61d16581e64dc3fdeab80c8d6ff485e33e66ffecff7f505063a0e96decff0ce4ef86c"
+    },
+    {
+      "projectID": 848381,
+      "fileID": 6363277,
+      "dir": "mods",
+      "file": "samurai_dynasty-0.0.49-1.20.1-neo.jar",
+      "size": 2367177,
+      "hash": "97d525a4f30b46b2b959b257bfb5e098090398fd7ddb929d49afecb31dd3ec2f",
+      "sha512": "8cfa3a03ee57ce3845e09e077584d4e2e64863399e5e9cdc8085c96ea95b452d861c02750add9b828cb6ef9590e9ae5b68c490bd6981baf538ed3b055ae72dcd"
+    },
+    {
+      "projectID": 563928,
+      "fileID": 6290448,
+      "dir": "mods",
+      "file": "TerraBlender-forge-1.20.1-3.0.1.10.jar",
+      "size": 107532,
+      "hash": "c109016f46ca9bdae69976bf080bbf2e8e5968cb66c0a78845f8ca6af5dbbeb1",
+      "sha512": "ef0c98e3d652f420a08a8d4205661ecb61c990ff19fabe04b9a0334b6a1bc671079dde74199a847e25df96f2a8262a35f37a0fca3c8fec95f7139074734ff8f5"
+    },
+    {
+      "projectID": 250498,
+      "fileID": 6586086,
+      "dir": "mods",
+      "file": "mowziesmobs-1.7.3.jar",
+      "size": 35239406,
+      "hash": "4d54374808bb4c91dc2660d67a2558dd4a79eb56ae4eeeec4e4d7446973cb0ba",
+      "sha512": "cd353cae6ea53b2c8026f570e52f38ca19982c4db60b62ebd1afd5d8d54febdd7d3805a92a8f6ab31522fb9fe709e50f63110854b701cd50ddd3cb11cb0f9e31"
+    },
+    {
+      "projectID": 309858,
+      "fileID": 5198323,
+      "dir": "mods",
+      "file": "forbidden_arcanus-1.20.1-2.2.6.jar",
+      "size": 2783387,
+      "hash": "f45d9d919b5e2ee2574fbfac340293420db80327c543dcf9c1b4fd3a79c8cc61",
+      "sha512": "7cb486768fac70011c02f3fb2136ae4dd331253edbc70f1240417b22f6daa43e07dd9748b9a92ebe5153cb0d4f397b764e820f8366a6d0f39b9f08e0fbea6388"
+    },
+    {
+      "projectID": 1063296,
+      "fileID": 5529869,
+      "dir": "mods",
+      "file": "enhanced_boss_bars-1.20.1-1.0.0.jar",
+      "size": 254629,
+      "hash": "c86c6e909ec4731efaae4b97bb06d7d5a559794861c5805491ee0da0497c4877",
+      "sha512": "5638be80eebd9b3176ce7b3aff2a5ef9c74eab25de403821e31a58bc8752c06f7e63d1179e6e2197b52102af026c87ff3b190ec7d528c975089db0d755ac3bf0"
+    },
+    {
+      "projectID": 388172,
+      "fileID": 6789487,
+      "dir": "mods",
+      "file": "geckolib-forge-1.20.1-4.7.3.jar",
+      "size": 1012611,
+      "hash": "dab588800464feb1db6e38f8675d9726d46f55de3da4a5b6fd5995e5f1de63a2",
+      "sha512": "003c6ffaf17e2b6ca4cdecc20cde90b2ce713a173478774f3a27f51a73f51f11cb0d7c7cf1ef1e630259b39caf3ab29978f86ec95fd3420d9ceba6de9af9590b"
+    },
+    {
+      "projectID": 977855,
+      "fileID": 5844739,
+      "dir": "mods",
+      "file": "ice_and_fire_spellbooks-2.3.1-1.20.1.jar",
+      "size": 162612,
+      "hash": "5bbf33d80821c748f48854c9d79cd4bd7a93cd466ef45789d1d704dbaabae99c",
+      "sha512": "731acba565a46ad5e68b3961cacd8f7c7ff7d398365748d45a0aedbe6c3155cc85e212259a4d586f3be199d7c927019122ff137782a75b3c79e8f7e66299d7be"
+    },
+    {
+      "projectID": 322270,
+      "fileID": 6247473,
+      "dir": "shaderpacks",
+      "file": "Kappa_v5.3.zip",
+      "size": 3872527,
+      "hash": "7748c7884d593fcebc23863bd4bad1fbae9fadb9cebc73165290d4705b89fe9d",
+      "sha512": "1103f42fe599ac6634675aa58e17de94b77b89ba148f30f3b4168eaebfe9e6ebc7fec76968c33b145d64e3234746efe3a932e0c2c46785f7e1b5b8bda8d355f9"
+    },
+    {
+      "projectID": 245211,
+      "fileID": 6106996,
+      "dir": "mods",
+      "file": "theoneprobe-1.20.1-10.0.3.jar",
+      "size": 331601,
+      "hash": "2a229ca4fd43c450873a09973680f97b2d24d01ab4295685921852eda722acd1",
+      "sha512": "7a199e9e88e7214d29b4b3ae5c80a5a3ce9233ad5d304570383985951edd5c4b41dfa4137d51f36327c6ec24cc2edd7a1267956dc3486a154e14459bc7427b62"
+    },
+    {
+      "projectID": 348521,
+      "fileID": 5729105,
+      "dir": "mods",
+      "file": "cloth-config-11.1.136-forge.jar",
+      "size": 1181413,
+      "hash": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
+      "sha512": "137c4af99c53d77317cbfb1cc8c49fc2761708b49d1992f51fd846960df41dde3a83519c987e081508d4ed90c603566f3d5a6cb620ad9d85b8f4de59aa9115ef"
+    },
+    {
+      "projectID": 880483,
+      "fileID": 6735044,
+      "dir": "mods",
+      "file": "cataclysmiccombat-1.4.1-1.20.1.jar",
+      "size": 4291,
+      "hash": "9a32d91de2aa9cb474c2045a2327efe061c1423b1a5f85ae23989cce78c0850c",
+      "sha512": "f24bb14618222028b97606e0ceb683b1c3b04e65710cadf7a06d1ca9f28c4dc03359a892f228fb9394df7e401f0def64feb61573b1798a92c5a2c2fdb958d3b2"
+    },
+    {
+      "projectID": 581495,
+      "fileID": 6020952,
+      "dir": "mods",
+      "file": "oculus-mc1.20.1-1.8.0.jar",
+      "size": 2851119,
+      "hash": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
+      "sha512": "1bb4ac77400d6684347988ed298a692c2cb15cf7923693607eb8739b171a20fef7412259e9e157111d9ce21779badab386029956f7d2283a9e611722a373e9d5"
+    },
+    {
+      "projectID": 1021783,
+      "fileID": 5388398,
+      "dir": "mods",
+      "file": "realmrpg_quests-0.1.1-forge-1.20.1.jar",
+      "size": 981055,
+      "hash": "15cd8dc07d6519ba1d355c58bf0ff833b3add8f05454441c7cd61ecb082b480a",
+      "sha512": "f519da9d03d4a07559935f47098e0dbb76de4001dc6e32b8b0fa2a2aa9173f80b98d012ee1761872c0f7ce7dc7c972988d535f8cd15c8e8b534dd44a7407225b"
+    },
+    {
+      "projectID": 551151,
+      "fileID": 5528724,
+      "dir": "mods",
+      "file": "EnchantingInfuser-v8.0.3-1.20.1-Forge.jar",
+      "size": 177437,
+      "hash": "2563fb5ed1c4737c2adbc379ab4782dee89cc80a25ca938d3294a6fe0b13f6a4",
+      "sha512": "a25d65f523edd83c357dff82a855ee0d0ed2a455f52d26156e4a25c028869819481ebc4fc70c708957345dc213a3f2ce1f18f5940ca8533be6d5c322a703e5d2"
+    },
+    {
+      "projectID": 1093481,
+      "fileID": 6733624,
+      "dir": "shaderpacks",
+      "file": "Body Camera Shader - V1.4.1.zip",
+      "size": 484090,
+      "hash": "07270dc2aed7c35e1a22c6b42d4ffbba8b75f672be661b1e58ed85a1a6110751",
+      "sha512": "7a0e187eaafb75fc8e4e9532ceaec8c6a368f563a2d30f1006b69b71bc75cfb5ed6e15a677e06d749b6cb0edeedfa9bbe7dd363f8874663c5056532d1b4242cd"
+    },
+    {
+      "projectID": 883166,
+      "fileID": 4714310,
+      "dir": "mods",
+      "file": "Stellarity-v2-0e.jar",
+      "size": 12562436,
+      "hash": "7cf2f221caa42e7a49754f8e788b07abeee3dac0545a30dc207c9deefe18a0a2",
+      "sha512": "ea0233799a8919fc6c701751b7977ec2387b2b17a89cd0d7fa5dd8ac044bae5036886100819332944c7a55b7236963e8c2123a76a0b38ec773d85c4bdff50568"
+    }
+  ]
+}
